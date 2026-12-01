@@ -1,0 +1,13 @@
+/.venv/
+__pycache__/
+.pytest_cache/
+/evidence/
+/data/
+/replay/
+*.npz
+*.npy
+*.edf
+*.rec
+*.pt
+*.pth
+*.ckpt
