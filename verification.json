@@ -1,0 +1,79 @@
+{
+  "round10": {
+    "exhibits": {
+      "SIT_BSPC_round10_architecture_20261201.tex": "0d42a72142877432434170ccf84c9388cf97ff5f1dbf3c1625043fefb89d36d2",
+      "SIT_BSPC_round10_coverage_20261201.tex": "b186bc8017fa478b5799b5b61a36eba5f912bf3b8564d177d6891f73181ab7e1",
+      "SIT_BSPC_round10_directions_20261201.tex": "17900d78d92dede19295b83dfb42a9f7177785388735d9dda37e794e8840d375",
+      "SIT_BSPC_round10_frontiers_20261201.pdf": "0e03200d2189bf047a7806c69511ddec80f11061de7903293ac88c77c85223ab",
+      "SIT_BSPC_round10_layout_contrasts_20261201.tex": "9a8838b8640f26e86247ee3ba3281ccfc2372a61712c43819fa3bf68cd333d5e",
+      "SIT_BSPC_round10_layouts_20261201.tex": "4b30a68b363b9698a46a5bec3d4a72933f08e468c42ab1c139a7b536c8e03606",
+      "SIT_BSPC_round10_seed_20261201.tex": "0c853874c23840592ee766a19fb66cf9ca68bae5fd238ef38cae73609fafb5a7",
+      "SIT_BSPC_round10_stateful_20261201.tex": "1a4b723efd7c145a4cc6ac7f9ec9575e55df5687f78fc6ef6910bbca7b55169b",
+      "SIT_BSPC_round10_timing_20261201.tex": "84ce49eb6af384b0bb449bcfe3d194f6db0fbdd781d12e0cc7452bf993b1cbee"
+    },
+    "layout_fit": "d84c2f59837e7218449aeb8758a2cce957605f9b2a7f8346993cd07a3029bc89",
+    "layout_score": "3ae060a740d4ec9996d77855099f2a4fe4eb5efb86ff6292fe9fd7023941594c",
+    "policy_score": "07ec9ed3b72769bb1cc65d358f51d5e0d3b16ae5f6105c2b1c3b82eb41e440da",
+    "validation_score": "3aebeef183a617786d37470e9bb716c8795800c47a9d2474e63773d5ade75068"
+  },
+  "round11": {
+    "exhibits": {
+      "Common_floor_operating_points.tex": "6e142cde2b4f32453c53016ddbc9c6a312b683280bbf57a723bfa543f492d8cb",
+      "Joint_attainment_sensitivity.tex": "4bbe42e83348bc2ff2c3b2da833f9ba390925a26504cf38684f40a35b72c1d2b",
+      "Joint_compliance_sensitivity.csv": "cb4fbcd3057c1a14706b8ecb243867a3369c35ca6482b04104e40b37c08f9ac3",
+      "SIT_BSPC_round11_calibration_20261202.pdf": "271dbcf3de69a5de48989aec28fbecf63fb3d8dad334776786988c6260a06c1b",
+      "SIT_BSPC_round11_directions_20261202.tex": "31ce99a00e7c85385e0e4ba9432cb91da7a33bb146bedbaaeeeda15ff5624113",
+      "SIT_BSPC_round11_held_out_folds_20261202.csv": "4d5e0bc27b60e522793821561bd114bb531b160236fdc7147b923dcbf85132cd",
+      "SIT_BSPC_round11_local_20261202.tex": "fb78b1ce9baa7cc10cde2108fc8ecfb57896d853ed923d8cf892a33bd726b462",
+      "SIT_BSPC_round11_local_contrasts_20261202.tex": "418447cae15b675f49d3bee943afd1ee3ae67ddfc9d2684993acd6391658ebd9",
+      "SIT_BSPC_round11_sensitivity_20261202.csv": "b6fd548f805f9b3dad630b1931630895d7de103b74df374ddc94433214ae6377",
+      "SIT_BSPC_round11_stage_20261202.tex": "71f1e97bc39b2f572cb301beafe124a3fac177c2bc0742377c3ba26a82bbde96",
+      "SIT_BSPC_round11_transport_16_20261202.tex": "66af22d4e3ff935b077a2f72de21a5e9f0a05cfb82fa43583e7c7f2373fec858",
+      "SIT_BSPC_round11_transport_18_20261202.tex": "8497d66e721355ab53ac9cc34d7ce24fa68ed57ea1b10d886cf8ae544de0ca98",
+      "SIT_BSPC_round11_typed_20261202.tex": "0f943c77eae330d63752fe558eaf3dff57264fba470af219aa41d6d557eec7bc",
+      "SIT_BSPC_round11_within_20261202.tex": "1fb8c914cd39a8b3d7db5fb54961c89cba274e60bc17b00f054656ba39801425",
+      "SIT_BSPC_round11_within_contrasts_20261202.tex": "517c068134d21e2a81922766a4e63cf2e79e219ec2d5d7783588cef1126d0c4e"
+    },
+    "fit": "c826456f0d604217118d9aac73e9cd13c1504c90c5d5f0d9e1ccf374173803a7",
+    "score": "50e73da3c0551271cd4e7d2c325a8ed89b4baf4d120e58c3a69856d348c9b9e9"
+  },
+  "round6": {
+    "calibration": "5311fbb297a5582d49dec09b05a46d684ee2e01f889ee4a9386c1b259dda19e9",
+    "counts": {
+      "discovery": "865df21b4be0c51bf320a91b5f18680494c1b8302cb39b7b9a86ffc7d7a13683",
+      "holdout": "df3aafedfe4ad2b75fde2ebb77425d8f102146611ebc8978b6519d5ddb4d24ed",
+      "isruc": "ea1420fadc76e215fb516d48f1d17e2df9d9fcf3c3d528feda4c4e835dfd4e1f"
+    },
+    "exhibits": {
+      "SIT_BSPC_round6_by_direction_20261201.csv": "951a1c516633bca66aa89d86cebdcd90a71e2ef56352e6cb7a6f09179428ae44",
+      "SIT_BSPC_round6_site_waveform_20261201.tex": "efae549aea5e4b802b267c210692f701e7d45da100b8a9f04e79585be1d2445e"
+    },
+    "replication": "231d0b6805709893b50dfb74e72ead31a55c4940d9f0d7c9363f0fe01167c831",
+    "score": "1145c3456ad697e36321ed49bb8e223b76808ce95e767b52188270cc16c75931"
+  },
+  "round7": {
+    "calibration": "7036d9f4bf9fe9b8a31ba61e39c5f5c23e19224c8dbf69802258b6b82078e0ca",
+    "counts": {
+      "discovery": "40803f25c925ac427b948ccebac9ff45bd97c42d31066b0422b97a342764c09a",
+      "holdout": "d1b66f5867736f966665c90d97581d69ca25a61a662f5e39c3355695016ec3e8",
+      "isruc": "1d7194097aa741680d9ff68ffd93b60119043980de4d106bdffa53f757c845d4"
+    },
+    "exhibits": {
+      "SIT_BSPC_round7_agreement_main_20261201.tex": "e6eede572fc8d67c64dc7252d33acfb2e424308f16ea8c5f254e0cdd0a0b97d5"
+    },
+    "score": "6a0a1c535b1e61b826fdacc22087135220e3bdbe5e51841b5291a32bcd046f8a"
+  },
+  "round8": {
+    "calibration": "9a9e37ec977cfae100fa95d4a97c5eae2f13c571ad3be2584862a64d801eb0d9",
+    "counts": {
+      "discovery": "5d19d9424303f53e5881363c96a2d809d27ea738d5c484934f0b2e07b5218790",
+      "holdout": "d4fe43de4ac3cacabf2c0222078c6db6f6128af78739f262481dae8d12425fbf",
+      "isruc": "7279179f1f21797c9e76da5a76cbb10b17f6174849a99dda4651a4767c45b151"
+    },
+    "exhibits": {
+      "SIT_BSPC_round8_offsets_20261201.pdf": "e19354811b34456d28579107eaf2a7073ec6b9d80fa5db75e881fd524866010b",
+      "SIT_BSPC_round8_timing_main_20261201.tex": "8aad7986798ee34fb3fffcd0817c8429265d713a9893045abbbaf4fe9586ddd2"
+    },
+    "score": "d281d2b273f9c8d80c2193dae479e53816570b31d27fcabc41e2884c2555e522"
+  }
+}
