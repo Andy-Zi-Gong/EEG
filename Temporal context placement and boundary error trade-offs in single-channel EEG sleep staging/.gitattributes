@@ -1,3 +1,0 @@
-# Reproduction receipts bind the exact bytes of the archived code and designs.
-*.py -text
-/decisions/*.md -text
