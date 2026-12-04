@@ -1,0 +1,232 @@
+\documentclass[border=1.3mm]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,tikz}
+\usetikzlibrary{arrows.meta}
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{ink}{HTML}{212C38}
+\definecolor{slate}{HTML}{4B5C6C}
+\definecolor{line}{HTML}{CDD7DF}
+\definecolor{blue}{HTML}{24547C}
+\definecolor{sea}{HTML}{226A58}
+\definecolor{signal}{HTML}{5A7489}
+\definecolor{wash}{HTML}{F3F6F8}
+\definecolor{recent}{HTML}{E8EFF6}
+
+\newcommand{\heading}{\fontsize{10.3pt}{12pt}\selectfont\bfseries}
+\newcommand{\familylabel}{\fontsize{9.4pt}{11pt}\selectfont\bfseries}
+\newcommand{\annotation}{\fontsize{7.9pt}{9.2pt}\selectfont}
+\newcommand{\microlabel}{\fontsize{7.2pt}{8.5pt}\selectfont}
+\newcommand{\tensorlabel}{\fontsize{7.6pt}{9pt}\selectfont}
+\newcommand{\shape}[1]{\ensuremath{\mathsf{#1}}}
+
+% A channel-by-time feature map, shown as a slab with a short stack depth.
+\newcommand{\featuremap}[6]{% x, y center, width, height, depth, accent
+  \begin{scope}[shift={(#1,#2)}]
+    \pgfmathsetmacro{\halfheight}{#4/2}
+    \pgfmathsetmacro{\topface}{\halfheight+0.60*#5}
+    \pgfmathsetmacro{\bottomside}{-\halfheight+0.60*#5}
+    \pgfmathsetmacro{\rightedge}{#3+#5}
+    \path[draw=#6!68,fill=#6!11,line width=.55pt,line join=round]
+      (0,\halfheight) -- (#5,\topface) -- (\rightedge,\topface) -- (#3,\halfheight) -- cycle;
+    \path[draw=#6!68,fill=#6!34,line width=.55pt,line join=round]
+      (#3,-\halfheight) -- (\rightedge,\bottomside) -- (\rightedge,\topface) -- (#3,\halfheight) -- cycle;
+    \path[draw=#6!68,fill=#6!18,line width=.55pt]
+      (0,-\halfheight) rectangle (#3,\halfheight);
+    \foreach \band in {-.26,-.13,0,.13,.26}{
+      \draw[#6!27,line width=.34pt] ({#3*.15},{\band*#4}) -- ({#3*.85},{\band*#4});
+    }
+  \end{scope}
+}
+
+% One 64-D embedding per input slot. Darkest always means current.
+\newcommand{\slots}[3]{% left, center y, accent
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \yy/\tint in {3/17,0/34,-3/61}{
+      \path[draw=#3!74,fill=#3!\tint,rounded corners=.37mm,line width=.5pt]
+        (0,\yy-1.03) rectangle (8.25,\yy+1.03);
+    }
+  \end{scope}
+}
+
+\newcommand{\logits}[2]{% center y, accent
+  \foreach \i/\stage in {0/W,1/N1,2/N2,3/N3,4/R}{
+    \pgfmathsetmacro{\tilex}{149.55+3.68*\i}
+    \path[draw=#2!62,fill=#2!17,line width=.48pt,rounded corners=.32mm]
+      (\tilex-1.43,#1-1.30) rectangle (\tilex+1.43,#1+1.30);
+    \node[centered,font=\microlabel,text=slate] at (\tilex,#1-3.31) {\stage};
+  }
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,text=ink,font=\annotation,
+  left/.style={anchor=west,inner sep=0pt,outer sep=0pt},
+  right/.style={anchor=east,inner sep=0pt,outer sep=0pt},
+  centered/.style={inner sep=0pt,outer sep=0pt},
+  edge/.style={-{Stealth[length=1.65mm,width=1.1mm]},line width=.66pt,rounded corners=1.1mm},
+  stem/.style={line width=.66pt,rounded corners=1.1mm}]
+  \path[use as bounding box] (0,0) rectangle (166,72.9);
+
+  \node[left,font=\heading] at (.2,70.8) {Causal EEG input};
+  \node[left,font=\heading] at (36,70.8) {Epoch encoders};
+  \node[left,font=\heading] at (100.2,70.8) {Temporal heads};
+  \node[left,font=\familylabel] at (147.9,70.8) {Stage logits};
+  \draw[line,line width=.58pt] (.2,67.55) -- (28.8,67.55);
+  \draw[line,line width=.58pt] (36,67.55) -- (94,67.55);
+  \draw[line,line width=.58pt] (100.2,67.55) -- (166,67.55);
+
+  % Three schematized traces, ordered in the same slots for A and D.
+  \node[left,text=slate] at (.7,63.0) {30 s per slot at 100 Hz};
+  \foreach \y/\slot/\index/\phase/\bg/\tracecolor in {
+    55.1/Older/1/30/wash/signal,45.9/Newer/2/120/wash/signal,36.7/Current/3/225/recent/blue}{
+    \path[draw=line,fill=\bg,line width=.45pt,rounded corners=.95mm]
+      (.7,\y-4.02) rectangle (28.0,\y+3.15);
+    \draw[\tracecolor!18,line width=.32pt] (2.1,\y+.6) -- (26.6,\y+.6);
+    \draw[\tracecolor,line width=.61pt,samples=147,domain=0:1,variable=\t]
+      plot ({2.1+24.5*\t},{\y+.6 +
+        .75*sin(1250*\t+\phase) + .37*sin(3180*\t+2*\phase) +
+        .29*sin(6910*\t+\phase) + .51*exp(-90*(\t-.63)^2)*sin(4100*\t+\phase)});
+    \node[left,font=\microlabel,text=\tracecolor] at (2.1,\y-2.36) {\slot};
+    \node[right,font=\microlabel,text=\tracecolor] at (26.55,\y-2.36) {$x_{\index}$};
+    \draw[signal!65,line width=.56pt] (28.0,\y) -- (31.15,\y);
+  }
+  \node[left,text=slate,font=\microlabel] at (.7,29.85) {Schematic waveforms};
+  \draw[signal!65,line width=.56pt] (31.15,36.7) -- (31.15,55.1);
+  \draw[blue,edge] (31.15,45.9) |- (36.0,50.45);
+  \draw[sea,edge] (31.15,45.9) |- (36.0,12.55);
+  \fill[signal] (31.15,45.9) circle (.64mm);
+
+  \node[left,font=\familylabel] at (.7,23.9) {Epoch lags};
+  \node[left,text=slate,font=\microlabel] at (.7,19.8) {Older to current};
+  \foreach \row/\layout/\first/\second in {13.85/A/2/1,7.85/D/6/5}{
+    \node[left,font=\annotation] at (1.25,\row) {$\layout$};
+    \foreach \xx/\value/\tint in {10/\first/11,17/\second/20,24/0/32}{
+      \path[rounded corners=.55mm,fill=blue!\tint] (\xx-2.7,\row-1.97) rectangle (\xx+2.7,\row+1.97);
+      \node[centered,font=\tensorlabel] at (\xx,\row) {\shape{\value}};
+    }
+  }
+
+  % Waveform path. The same encoder design is fitted independently in each family.
+  \node[left,font=\familylabel,text=blue] at (36,63.55) {Waveform encoder};
+  \node[left,text=slate] at (36,59.2) {Center, RMS scale, clip};
+  \node[centered,text=slate] at (88.05,59.2) {Project};
+  \draw[blue!73,stem] (36,50.45) -- (84.2,50.45);
+  \featuremap{36.6}{50.45}{8.0}{7.2}{1.05}{blue}
+  \featuremap{48.9}{50.45}{6.8}{8.5}{1.35}{blue}
+  \featuremap{60.5}{50.45}{5.6}{9.8}{1.8}{blue}
+  \featuremap{71.7}{50.45}{4.65}{11.05}{2.4}{blue}
+  \draw[blue,edge] (79.0,50.45) -- (83.9,50.45);
+  \slots{84.15}{50.45}{blue}
+  \foreach \xx/\dims in {41.15/16\times200,52.95/32\times100,64.2/64\times50,75.25/128\times25,88.28/3\times64}{
+    \node[centered,font=\tensorlabel] at (\xx,41.7) {\shape{\dims}};
+  }
+  \draw[line,line width=.55pt] (36.6,37.15) -- (44,37.15) (73.2,37.15) -- (78.7,37.15);
+  \node[centered,text=slate] at (58.6,37.15) {4 convolution + pool blocks};
+
+  % Spectral path. The strip shows the three feature groups across the 15 windows.
+  \node[left,font=\familylabel,text=sea] at (36,25.9) {Spectral encoder};
+  \node[centered,text=slate,font=\microlabel] at (42.75,21.7) {2-s windows};
+  \node[centered,text=slate,font=\microlabel] at (61.25,21.7) {Conv1d};
+  \node[centered,text=slate,font=\microlabel] at (75.85,21.7) {Mean pool};
+  \node[centered,text=slate,font=\microlabel] at (88.25,21.7) {Project};
+  \draw[sea!78,stem] (36,12.55) -- (84.1,12.55);
+  \begin{scope}[shift={(36.45,8.45)}]
+    \foreach \column in {0,...,14}{
+      \path[fill=sea!19,draw=white,line width=.18pt] ({.84*\column},3.6) rectangle ({.84*(\column+1)},8.1);
+      \path[fill=sea!35,draw=white,line width=.18pt] ({.84*\column},1.35) rectangle ({.84*(\column+1)},3.6);
+      \path[fill=sea!56,draw=white,line width=.18pt] ({.84*\column},0) rectangle ({.84*(\column+1)},1.35);
+    }
+    \draw[sea!72,line width=.55pt] (0,0) rectangle (12.6,8.1);
+  \end{scope}
+  \featuremap{52.3}{12.55}{6.8}{7.6}{1.45}{sea}
+  \featuremap{63.05}{12.55}{6.05}{8.75}{1.65}{sea}
+  \featuremap{73.15}{12.55}{3.9}{7.2}{.9}{sea}
+  \draw[sea,edge] (78.3,12.55) -- (83.9,12.55);
+  \slots{84.15}{12.55}{sea}
+  \foreach \xx/\dims in {42.75/15\times26,61.8/26\to48\to64,75.75/64\times3,88.28/3\times64}{
+    \node[centered,font=\tensorlabel] at (\xx,4.3) {\shape{\dims}};
+  }
+
+  % Readout 1: concatenate the three waveform embeddings and apply the dense head.
+  \node[left,font=\familylabel,text=blue] at (100.2,63.55) {Waveform CNN};
+  \draw[blue,stem] (92.4,50.45) -- (96.5,50.45);
+  \draw[blue,edge] (96.5,50.45) |- (100.25,54.65);
+  \fill[blue] (96.5,50.45) circle (.64mm);
+  \foreach \i/\tint in {0/17,1/34,2/61}{
+    \path[draw=blue!76,fill=blue!\tint,line width=.51pt]
+      ({100.5+4.75*\i},52.3) rectangle ({100.5+4.75*(\i+1)},57.0);
+  }
+  \draw[blue,edge] (114.8,54.65) -- (122.2,54.65);
+  \foreach \xx in {123.7,135.1}{
+    \path[draw=blue!68,fill=blue!19,rounded corners=.53mm,line width=.53pt]
+      (\xx-1.25,50.15) rectangle (\xx+1.25,59.15);
+    \foreach \yy in {52.45,54.65,56.85}{
+      \fill[blue!65] (\xx,\yy) circle (.35mm);
+    }
+  }
+  \draw[blue,edge] (124.95,54.65) -- (133.6,54.65);
+  \draw[blue,edge] (136.35,54.65) -- (147.65,54.65);
+  \node[centered,font=\microlabel,text=slate] at (107.62,48.7) {Concat. \shape{192}};
+  \node[centered,font=\tensorlabel] at (123.7,48.15) {\shape{128}};
+  \node[centered,font=\tensorlabel] at (135.1,48.15) {\shape{128}};
+  \logits{54.65}{blue}
+  \draw[line,line width=.53pt] (100.2,44.95) -- (166,44.95);
+
+  % Readout 2: the three epoch embeddings enter a GRU in temporal order.
+  \node[left,font=\familylabel,text=blue] at (100.2,41.35) {CNN--GRU};
+  \node[right,text=slate,font=\microlabel] at (144.5,41.35) {80 hidden units};
+  \draw[blue,stem] (96.5,50.45) |- (122.2,37.45);
+  \foreach \xx/\index/\tint in {103.6/1/17,112.9/2/34,122.2/3/61}{
+    \draw[blue!76,stem] (\xx,37.45) -- (\xx,36.96);
+    \path[draw=blue!75,fill=blue!\tint,line width=.46pt,rounded corners=.25mm]
+      (\xx-2.4,35.55) rectangle (\xx+2.4,36.96);
+    \draw[blue,edge] (\xx,35.55) -- (\xx,33.60);
+    \path[draw=blue!68,fill=blue!12,line width=.56pt,rounded corners=.8mm]
+      (\xx-3.28,28.03) rectangle (\xx+3.28,33.43);
+    \node[centered] at (\xx,30.73) {$h_{\index}$};
+  }
+  \draw[blue,edge] (106.88,30.73) -- (109.4,30.73);
+  \draw[blue,edge] (116.18,30.73) -- (118.7,30.73);
+  \draw[blue,edge] (125.48,30.73) -- (132.5,30.73);
+  \path[draw=blue!68,fill=blue!13,line width=.52pt,rounded corners=.65mm]
+     (132.75,28.12) rectangle (142.0,33.34);
+  \node[centered,font=\microlabel] at (137.37,30.73) {Linear};
+  \draw[blue,edge] (142,30.73) -- (147.65,30.73);
+  \node[left,text=slate,font=\microlabel] at (100.3,24.8) {Reset $h_0=0$};
+  \node[centered,text=slate,font=\microlabel] at (126.3,24.8) {Final state};
+  \logits{30.73}{blue}
+  \draw[line,line width=.53pt] (100.2,22.1) -- (166,22.1);
+
+  % Readout 3: all three slots supply keys and values; only current supplies Q.
+  \node[left,font=\familylabel,text=sea] at (100.2,18.8) {Spectral attention};
+  \draw[sea,stem] (92.40,12.55) -- (97.9,12.55);
+  \draw[sea,edge] (97.9,12.55) -- (100.0,12.55);
+  \draw[sea,edge] (97.9,12.55) |- (100.0,6.55);
+  \fill[sea] (97.9,12.55) circle (.40mm);
+  \node[centered,text=sea,font=\microlabel,fill=white,inner sep=.40mm] at (94.85,12.55) {$+P$};
+  \foreach \yy/\slottext in {12.55/{All slots\enspace$K,V$},6.55/{Current\enspace$Q$}}{
+    \path[draw=sea!53,fill=sea!9,rounded corners=.65mm,line width=.49pt]
+      (100.2,\yy-2.10) rectangle (118.1,\yy+2.10);
+    \node[centered,font=\microlabel] at (109.15,\yy) {\slottext};
+  }
+  \draw[sea,edge] (118.1,12.55) -- (121.6,11.45);
+  \draw[sea,edge] (118.1,6.55) -- (121.6,8.10);
+  \path[draw=sea!39,fill=sea!5,line width=.44pt,rounded corners=.62mm]
+    (121.8,5.85) rectangle (129.75,13.7);
+  \foreach \xx in {122.72,125.98}{
+    \foreach \yy in {6.74,10.00}{
+      \path[draw=sea!69,fill=sea!25,line width=.49pt,rounded corners=.36mm]
+        (\xx,\yy) rectangle (\xx+2.85,\yy+2.85);
+    }
+  }
+  \node[centered,font=\microlabel,text=slate] at (125.78,3.1) {4 heads};
+  \draw[sea,edge] (129.75,9.78) -- (132.6,9.78);
+  \path[draw=sea!60,fill=sea!10,line width=.52pt,rounded corners=.68mm]
+    (132.8,5.78) rectangle (144.3,13.78);
+  \node[centered,font=\microlabel] at (138.55,11.14) {Residual};
+  \node[centered,font=\microlabel] at (138.55,8.16) {FFN};
+  \node[centered,font=\microlabel,text=slate] at (138.55,3.1) {+ linear};
+  \draw[sea,edge] (144.3,9.78) -- (147.65,9.78);
+  \logits{9.78}{sea}
+\end{tikzpicture}
+\end{document}

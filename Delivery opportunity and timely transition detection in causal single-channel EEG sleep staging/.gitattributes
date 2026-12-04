@@ -1,0 +1,4 @@
+# Preserve file hashes on checkout.
+data/** -text
+replay/** -text
+figures/** -text

@@ -1,0 +1,91 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,tikz}
+\usetikzlibrary{arrows.meta}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{222A32}
+\definecolor{muted}{HTML}{5A6571}
+\definecolor{rule}{HTML}{D9DFE4}
+\definecolor{navy}{HTML}{24547C}
+\definecolor{rust}{HTML}{9C492D}
+\definecolor{green}{HTML}{2A6F5E}
+\newcommand{\figfont}{\fontsize{8.7pt}{10pt}\selectfont}
+\newcommand{\paneltitle}{\fontsize{9.8pt}{11pt}\selectfont\bfseries}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,text=ink,font=\figfont,>=Stealth,
+  l/.style={anchor=west,inner sep=0pt},
+  center/.style={inner sep=0pt}]
+  \path[use as bounding box] (0,0) rectangle (16.9,6.25);
+  \node[l,font=\paneltitle] at (0,6.02) {a\quad Inputs at successive calls};
+  \fill[ink] (10.34,5.94) rectangle (10.65,6.10);
+  \node[l] at (10.79,6.02) {Call $t$};
+  \draw[ink,line width=.65pt] (12.08,5.94) rectangle (12.39,6.10);
+  \node[l] at (12.53,6.02) {Call $t+1$};
+  \node[center,text=muted] at (15.72,5.46) {Shared epochs};
+  \foreach \lag in {-6,...,1}{
+    \pgfmathsetmacro\x{3.85+1.39*(\lag+6)}
+    \ifnum\lag=0\def\tick{$t$}\else
+      \ifnum\lag=1\def\tick{$t+1$}\else\edef\tick{$t\lag$}\fi
+    \fi
+    \node[center,text=muted] at (\x,5.46) {\tick};
+    \draw[rule,line width=.45pt] (\x-.695,3.29) -- (\x-.695,5.21);
+  }
+  \draw[rule,line width=.45pt] (14.275,3.29) -- (14.275,5.21);
+  \foreach \code/\name/\col/\y/\old/\new/\shared in
+    {A/Adjacent/navy/4.88/-2/-1/2,G/Near gapped/muted/4.25/-3/-2/1,D/Displaced/rust/3.62/-6/-5/1}{
+    \node[l,text=\col,font=\figfont\bfseries] at (0,\y) {\code};
+    \node[l] at (.51,\y) {\name};
+    \pgfmathtruncatemacro\oldnext{\old+1}
+    \pgfmathtruncatemacro\newnext{\new+1}
+    \foreach \lag in {\old,\new,0}{
+      \pgfmathsetmacro\x{3.85+1.39*(\lag+6)}
+      \ifnum\lag=\newnext
+        \fill[\col!13] (\x-.51,\y-.26) rectangle (\x+.51,\y+.26);
+      \else
+        \ifnum\lag=\oldnext
+          \fill[\col!13] (\x-.51,\y-.26) rectangle (\x+.51,\y+.26);
+        \fi
+      \fi
+      \fill[\col] (\x-.37,\y+.040) rectangle (\x+.37,\y+.179);
+    }
+    \foreach \lag in {\oldnext,\newnext,1}{
+      \pgfmathsetmacro\x{3.85+1.39*(\lag+6)}
+      \draw[\col,line width=.66pt] (\x-.37,\y-.179) rectangle (\x+.37,\y-.040);
+    }
+    \node[center,text=\col,font=\figfont\bfseries] at (15.72,\y) {\shared};
+  }
+
+  \draw[rule,line width=.6pt] (0,3.10) -- (16.9,3.10);
+  \node[l,font=\paneltitle] at (0,2.79) {b\quad Delivery for a one-epoch target};
+  \node[l,text=muted] at (0,2.17) {Scored stage};
+  \fill[rule!65] (3.16,1.95) rectangle (5.40,2.39);
+  \fill[green!15] (5.40,1.95) rectangle (10.62,2.39);
+  \fill[rule!65] (10.62,1.95) rectangle (16.35,2.39);
+  \node[center,text=muted] at (4.27,2.17) {Source};
+  \node[center,text=green,font=\figfont\bfseries] at (8.01,2.17) {Target episode};
+  \node[center,text=muted] at (13.23,2.17) {Next stage};
+  \draw[green,line width=.7pt] (5.40,1.95) -- (5.40,2.39);
+  \draw[rust,line width=.7pt] (10.62,1.95) -- (10.62,2.39);
+  \draw[rust,densely dashed,line width=.65pt] (10.62,1.92) -- (10.62,.42);
+
+  \node[l] at (0,1.48) {30-s updates};
+  \node[l] at (0,.82) {15-s updates};
+  \foreach \y in {1.48,.82}{
+    \draw[rule,line width=.65pt] (3.16,\y) -- (16.35,\y);
+    \node[center,text=muted] at (5.40,\y) {$\times$};
+  }
+  \foreach \x in {10.62,15.84}{
+    \filldraw[draw=rust,fill=white,line width=.87pt] (\x,1.48) circle (1.9pt);
+  }
+  \node[l,text=rust,fill=white,inner xsep=2pt,inner ysep=1pt] at (10.90,1.48) {At target exit};
+  \fill[green] (8.01,.82) circle (2.2pt);
+  \node[center,anchor=south,text=green,fill=white,inner sep=1.4pt] at (8.01,.95) {Before exit};
+  \foreach \x in {10.62,13.23,15.84}{
+    \filldraw[draw=rust,fill=white,line width=.87pt] (\x,.82) circle (1.9pt);
+  }
+  \node[l,text=muted] at (0,.19) {Time from entry};
+  \foreach \x/\time in {5.40/0,8.01/+15,10.62/+30,13.23/+45,15.84/+60}{
+    \node[center,text=muted] at (\x,.19) {\time\,s};
+  }
+\end{tikzpicture}
+\end{document}
