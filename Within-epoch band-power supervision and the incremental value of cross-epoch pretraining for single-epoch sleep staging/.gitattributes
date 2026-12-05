@@ -1,0 +1,2 @@
+# Keep distributed source and archive bytes stable for SHA-256 verification.
+* -text

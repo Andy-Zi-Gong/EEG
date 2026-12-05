@@ -1,0 +1,121 @@
+{
+  "axes": [
+    "reference_model",
+    "participant_slot",
+    "direction",
+    "budget",
+    "draw",
+    "reference_stage",
+    "predicted_stage"
+  ],
+  "confusion_matrices": {
+    "clock0": 1040,
+    "clock30": 1040,
+    "gx36m": 1200,
+    "sc29": 4640
+  },
+  "counts_sha256": "4c44266ba24005edcbe3546a55fb001037d8563f2a6b44526eb1b8481b484db5",
+  "guard_sha256": "35e0f2c600facf1c10f28ba331b42f23a095ed96ced39d2bb47436489fd6cbad",
+  "identity": {
+    "amri_ready_sha256": "9d09e73b3b6879647474a857252ff8c80741e33bc1074fe5cdbc2901df41071e",
+    "arms": [
+      "Rich46Ridge",
+      "SupervisedMSCNN"
+    ],
+    "budgets": [
+      "0%",
+      "1%"
+    ],
+    "cnn_seed": 20261204,
+    "cnn_training_sha256": "6bbaae98bc010a70f3de05639cb51a88f06d1efc750a42143494df516894fb2f",
+    "code": {
+      "sit_bspc_jepa_amri_replay.py": "e4cf50cba7b82d910bb7b19e5a4ea6a75e8c288650578128179656f29d5cadbf",
+      "sit_bspc_jepa_endpoint_level_score.py": "df60e839f241793da9bd3cfd3d234c17ae6f4578c155ccbc419b5a958575b58f",
+      "sit_bspc_jepa_evaluate.py": "743dca73a3c7b32c0800438e3dda867df6dee9c7d2a2843dbe28fc2c203b2ee4",
+      "sit_bspc_jepa_repeat_night_references.py": "fd844a9fd4c536ffd724e4b21f3fa74009daf54ef36ba565e4e453b7603a221d",
+      "sit_bspc_jepa_revision_rich.py": "79c79fb4b7b07da71089274f12d263d2224db9f7559ebd57db5a6ab70608058e",
+      "sit_bspc_jepa_supervised_baseline.py": "913fbdeb1f422d298ecc51545b5775a29bda1060cd0204f0f482a3536eaaaa0c",
+      "sit_jbhi_b_multihorizon_crossnight.py": "7b7d615a0b9d695b534fcacb4028ea30eec1c1a193be86820e56473d61e290ed",
+      "sit_jbhi_b_multihorizon_sc29.py": "1f105e85b2fd4c259eaa2a87800ba92861db77f0b79b5e674bcaa004013ea7ee",
+      "sit_jbhi_dual_trend_readout.py": "1397e40416c79b201dae25f6683d05559aaa2803fec90b5487b7d4890087a4d6",
+      "sit_jbhi_gx36m_intake.py": "cca1bf5aa1b8d30e2d34c4fe7deacb40baedbb055780ed3966b91a72cd4d75a4",
+      "sit_jbhi_gx36m_predict.py": "5a7e167191b45b8cb066564253237e613aff7dab5d3966058cb13d47916db595",
+      "sit_jbhi_gx36m_score.py": "8c3d046fc2c682f4a761234e4db59ee4f54042f4191c9b8165a46c9ae8ce1d19",
+      "sit_jbhi_sc_spectral.py": "58d5eb4a4cbc7511b6b90c0aaffd585c821a40cb68578b03a14d6502f76372e2",
+      "sit_jbhi_three_gaps_features.py": "a8baedc2f89917e9e319d34239b4fcb82de5a2940185ac09cb18e7a47efb0b6d",
+      "sit_jbhi_trend_local_calibration.py": "ade2874d67ba1882fd61191502f74a12f1ce9f31bf0a874705d5223647ee3606"
+    },
+    "draws": [
+      20261121,
+      20261122,
+      20261123,
+      20261124,
+      20261125,
+      20261126,
+      20261127,
+      20261128,
+      20261129,
+      20261130,
+      20261131,
+      20261132,
+      20261133,
+      20261134,
+      20261135,
+      20261136,
+      20261137,
+      20261138,
+      20261139,
+      20261140
+    ],
+    "epochs_per_encoder_input": 1,
+    "family": "sit-bspc-jepa-repeat-night-references-v1",
+    "fit_slots": [
+      0
+    ],
+    "native_level_counts_sha256": "135d17cdb077be44b34b9ed56f5de0284d532f398de46ce64bffad8201303e7f",
+    "native_level_prescore_sha256": "50cc291ac3e49f13e0d99c31949a224f356cfef1c63b8ff6e3b8471cb8e83952",
+    "protocol_sha256": "044e817e591e5f41a8c1cbcc9b5f6eb1bfcff7d14bdc0d9143c9300fe184ab03",
+    "schema": "sit-bspc-jepa-repeat-night-references-v1"
+  },
+  "predictions": {
+    "clock0": "392a394a26202d1c839023d4a0d8174010456fa80b1f3a5d06decf5596f9939d",
+    "clock30": "4002dbc326073ebb770a60bbdc487ba2b34fee7ca9baf6126aa1cdf81f9c4837",
+    "gx36m": "0ceb8d6692533dbc005c8ed8995ef06510d44202f682d970baa5137142d2c217",
+    "sc29": "3f17e5f508487917539b10e10a498ca12898ea82015606a91b3c6288c950648f"
+  },
+  "prescore_sha256": "2d16605b9eb4c21a41ebcfdb43201e8b799929ea5f33a1344b3aa43e668861a9",
+  "provenance": {
+    "clock0": {
+      "independent_confusion_tally": true,
+      "native_prescore_sha256": "44390e1c99c550091469a721c27b01d8b8d2a3176931b68b94620d74bd164edf"
+    },
+    "clock30": {
+      "independent_confusion_tally": true,
+      "native_prescore_sha256": "44390e1c99c550091469a721c27b01d8b8d2a3176931b68b94620d74bd164edf"
+    },
+    "gx36m": {
+      "counts_sha256": "d4354e0ad39c5aa86c6a792e0d7c66676f2f9aa1b54242ad651806700e440e67",
+      "score_sha256": "88423cfb9b95f5d11ed88d62b98b36865576ba4c1eed9d1a5b10393d45aea473",
+      "verify_sha256": "ba30a5b75de37d2c2bc747fdf8c147a8a350228cf6ea7c803e7de637c32f7d55"
+    },
+    "sc29": {
+      "cnn_archive": {
+        "counts_sha256": "299e410f9e23075e7d61a7b635262b1b20e6ced543fdc8d27a9196ef3c0be475",
+        "predictions": "331c1029884a44d854a8f5f5c009e3527af229e4c88f48a10311ddf9960da11d",
+        "score": "7661576b42e3b4128a7ab404650d21c18929af7c8c8f946135edd5dae02026e1",
+        "verify": "7adb8b4b50b129e02e356a0bb6fa5a763c64a2424a0009c8c1ecc3cb04729654"
+      },
+      "counts_sha256": "c381fc700eab12f00cc5e96f5595d72557648620b5dd2ea482f5c11ec59ac4bf",
+      "score_sha256": "e6d2fa40b56c63fe9bf0ee1e8ddc41f721a57a9056760475c4e2717e3bd2145a",
+      "verify_sha256": "d9796f775da6a20410399780d1e5b470c58714722c1323f59004efba30eda54b"
+    }
+  },
+  "reference_marginals_equal": true,
+  "runtime": {
+    "cuda": "11.3",
+    "device": "cuda:0",
+    "numpy": "1.23.5",
+    "scipy": "1.10.1",
+    "torch": "1.12.1+cu113"
+  }
+}
