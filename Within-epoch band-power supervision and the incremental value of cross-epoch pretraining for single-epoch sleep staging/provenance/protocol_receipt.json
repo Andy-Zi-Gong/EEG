@@ -1,0 +1,77 @@
+{
+  "date_of_protocols": "2026-12-03",
+  "time_zone_for_protocol_dates": "Asia/Shanghai",
+  "protocols": {
+    "factorial": {
+      "file": "SIT_BSPC_JEPA_spectral_factorial_v1_20261203.md",
+      "sha256": "f2a37de1dcc4890601b7902015e4b7a1de71ffa84ee77667fcd7ee09f2f3dfa6",
+      "receipt_sha256": "22f4168e376bc01444954fc1b0d94011d63874c25aafc9df464094293185a733",
+      "receipt_field": "identity.protocol_sha256",
+      "receipt_type": "training",
+      "training_end_utc": "2026-12-03T05:25:28.641199+00:00",
+      "auxiliary_coefficients_p_left_right": [
+        1.0,
+        0.3,
+        0.3
+      ]
+    },
+    "extension": {
+      "file": "SIT_BSPC_JEPA_revision_20261203.md",
+      "sha256": "31559466ab92c149867e9698b158682a74791f066e4d815f731c5fda53d67f5b",
+      "receipt_sha256": "6c9951cc43e3d51bcd209ccba3d75e5631690e14697a0dd4b441c6c6e8dae57e",
+      "receipt_field": "identity.protocol_sha256",
+      "receipt_type": "training",
+      "training_end_utc": "2026-12-03T10:31:25.019511+00:00"
+    },
+    "hmc": {
+      "file": "SIT_BSPC_JEPA_revision_HMC_20261203.md",
+      "sha256": "ce75a1eb66d21f0037f7e52c276e3920b554726ced210837da16e98ac556d24b",
+      "receipt_sha256": "e53bb137054d3cfec027422980ca93a4acdf10a344b3dc2adc5e8f0197b4528b",
+      "receipt_field": "scope.protocol_sha256",
+      "receipt_type": "native score"
+    }
+  },
+  "oa_terminal_score_seal": {
+    "guard_sha256": "8b2485f4093c7365d7992ac1c2cc23dc81f0c4fa17f080389ac148af27f4d257",
+    "prediction_files": 96,
+    "prediction_sha256": "e0c19dab00cff74661cf790e68bd88e9c6766a96d4cbb66278072ede7bc7f618",
+    "query_labels_read": 0,
+    "schema": "sit-bspc-jepa-evaluate-v1"
+  },
+  "hmc_terminal_score_seal": {
+    "prescore_sha256": "c8bd034ba1c1cbd951f49f166ce28e13dbd12d8dc7fa4495a3bad47820f719b9",
+    "before_reference_sha256": "47e96904c9c084b52c025d34addfbadbfad33769b1cfe459ce15a77779e2a4e3",
+    "prediction_runner_sha256": "aa85e6a971899a76187b154af8cb37f5611eed47397bcb1e512b76fd1e3d04f8",
+    "protocol_sha256": "ce75a1eb66d21f0037f7e52c276e3920b554726ced210837da16e98ac556d24b",
+    "query_labels_read": 0,
+    "training_sha256": "22f4168e376bc01444954fc1b0d94011d63874c25aafc9df464094293185a733",
+    "population_sha256": "bef612512675a79e31dc75e9dc3462d701fe6530d232e17e6ed54aa70f9a6e11",
+    "fit_epochs": 85811,
+    "fit_groups": 4,
+    "fit_people": 16,
+    "arms": [
+      "A",
+      "A_P",
+      "A_B",
+      "A_P_B"
+    ],
+    "seeds": [
+      20261120,
+      20261124
+    ],
+    "recordings": 151,
+    "scored_epochs": 134512
+  },
+  "prior_oa_protocol": {
+    "filename": "SIT_JBHI_B_wearanize_oa_frozen_v1_20261202.md",
+    "date": "2026-12-02",
+    "sha256": "32005c017b08b25622b94dd6690a4e12eb68f10d70927f4731a48d1d985ddf49",
+    "contrast": "BA(S+B)-BA(S) for the earlier native two-arm experiment",
+    "scorer1": "primary for the two-arm analysis",
+    "scorer2": "sensitivity, including common coverage"
+  },
+  "prior_hmc_use": {
+    "first_related_project_protocol_date": "2026-11-30",
+    "earliest_listed_protocol": "SIT_JBHI_HMC_external_population_20261130.md"
+  }
+}

@@ -16,6 +16,8 @@
     "level_counts.npz": "135d17cdb077be44b34b9ed56f5de0284d532f398de46ce64bffad8201303e7f",
     "level_scores.json": "53a7e966fac1e584bf27137a4e15801784b22363ff6ecd6df4d467e4f6306eb9",
     "level_training.json": "f13cb0f46500c4e5732e45e3dec4d714c0642c2bffad112fa3395f8b9cdeeabe",
+    "major_revision_receipt.json": "b5477266625750982754ca6e1b072924ad6d71990542f96e12a1fff128b2c49c",
+    "oa_cnn_counts.npz": "0a757daf5b941928b423ae5c9be3b206ae0abc279996dd12abd7817147ec4271",
     "practical_counts.npz": "4c44266ba24005edcbe3546a55fb001037d8563f2a6b44526eb1b8481b484db5",
     "practical_receipt.json": "0c1a8432bfb5d88d514003d9dd3d6000b14aec9ff3e1ae7f9cf232f928414458",
     "reconstruction.json": "35d45295b74890d98c580a09e7a0be2e9ad83afdca2a24dc6544774c9300a4af",
