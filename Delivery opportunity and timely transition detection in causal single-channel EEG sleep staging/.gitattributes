@@ -1,5 +1,2 @@
-# Preserve file hashes on checkout.
-data/** -text
-replay/** -text
-figures/** -text
+# Preserve companion file hashes on checkout.
 cmpb-r9/** -text

@@ -1,7 +1,0 @@
-deadline_ms,opportunity_stratum,reference_changes,matches_decimated,matches_15s,within_stratum_recall_decimated_percent_estimate,within_stratum_recall_decimated_percent_ci95_low,within_stratum_recall_decimated_percent_ci95_high,within_stratum_recall_15s_percent_estimate,within_stratum_recall_15s_percent_ci95_low,within_stratum_recall_15s_percent_ci95_high,within_stratum_recall_difference_pp_estimate,within_stratum_recall_difference_pp_ci95_low,within_stratum_recall_difference_pp_ci95_high,contribution_to_overall_recall_gain_pp_estimate,contribution_to_overall_recall_gain_pp_ci95_low,contribution_to_overall_recall_gain_pp_ci95_high
-30000,both,0,0,0,,,,,,,,,,0.0,0.0,0.0
-30000,only_15s,3247,0,464,0.0,0.0,0.0,13.6567643774,10.9316991499,16.4072244098,13.6567643774,10.9316991499,16.4072244098,13.6567643774,10.9316991499,16.4072244098
-30000,neither,0,0,0,,,,,,,,,,0.0,0.0,0.0
-60000,both,1924,404,566,20.7405470763,17.46597862,23.9193955878,29.2319457037,25.0441923264,33.4166522465,8.4913986274,6.9917224966,10.1879370507,5.1495130428,4.2634592829,6.1153317911
-60000,only_15s,1323,0,196,0.0,0.0,0.0,12.9768496721,9.9050895724,15.9312456121,12.9768496721,9.9050895724,15.9312456121,5.3824564103,3.9537798692,6.774615251
-60000,neither,0,0,0,,,,,,,,,,0.0,0.0,0.0

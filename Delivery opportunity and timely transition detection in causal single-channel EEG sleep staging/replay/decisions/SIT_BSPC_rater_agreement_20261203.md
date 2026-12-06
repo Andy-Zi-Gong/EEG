@@ -1,5 +1,0 @@
-# Agreement between ISRUC-I scorers
-
-This retrospective comparison uses the admitted ISRUC-I PSGs on the original waveform grid. Both endpoints of each transition are adjacent physical epochs scored by both raters. The archived grid and original score receipts authenticate the EEG call support and scorer files.
-
-We match each ordered stage pair between R1 and R2 within contiguous co-scored blocks, one to one at each tolerance of 0, 30 and 60 seconds. The objective maximizes match count and then minimizes total absolute offset. For each PSG let M be the count of matches and N1 and N2 the counts of transitions by R1 and R2. The matched percentages are 100 M/N1 and 100 M/N2, and symmetric event F1 is 200 M/(N1+N2). Each supported PSG has equal weight. Pooled totals are reported for audit. The intervals are marginal paired percentile intervals using the waveform analysis's 1,000 common ISRUC-I resamples. The observed counts are checked per PSG against the issued Round 6 expert-bank counts.
