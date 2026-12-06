@@ -1,6 +1,6 @@
 # S10 — Extended replay validation and opportunity audit
 
-**Version:** 1.0, CMPB companion archive. `MANIFEST.json` fingerprints the files in this archive. This is a supplement to, not a replacement for, S1–S9 and the earlier fixed [GitHub release](https://github.com/Andy-Zi-Gong/EEG/tree/e206e86a149a6684dcc20da9a5d5abf9d85cdc62). The earlier release has an MIT notice for the applicable earlier code; the notice does not grant rights to the datasets, checkpoints, or every new file in this supplement. Do not equate any supplement with a live controller.
+This directory contains the opportunity audit, validation code and aggregate results. `MANIFEST.json` records the file hashes. The examples use synthetic inputs and run offline.
 
 ## What can be reproduced without clinical data?
 

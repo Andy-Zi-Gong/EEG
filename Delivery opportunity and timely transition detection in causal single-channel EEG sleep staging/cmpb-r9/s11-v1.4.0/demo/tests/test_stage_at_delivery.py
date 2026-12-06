@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from scripts import sit_bspc_stage_at_delivery as check
+from scripts import stage_at_delivery as check
 
 
 class StageAtDeliveryTests(unittest.TestCase):

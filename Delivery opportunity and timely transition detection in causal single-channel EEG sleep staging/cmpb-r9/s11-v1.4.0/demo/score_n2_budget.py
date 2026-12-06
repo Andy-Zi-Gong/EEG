@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from scripts import score_ordered_transitions as scoring
-from scripts.sit_bspc_stage_at_delivery import followup
+from scripts.stage_at_delivery import followup
 
 
 HERE = Path(__file__).resolve().parent

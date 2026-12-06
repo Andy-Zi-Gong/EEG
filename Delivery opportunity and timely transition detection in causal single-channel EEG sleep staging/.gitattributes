@@ -1,2 +1,2 @@
-# Preserve companion file hashes on checkout.
+# Preserve toolkit file hashes.
 cmpb-r9/** -text
