@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Cite the version of this software companion together with the manuscript.
+title: 'Sleep-stage notification replay toolkit'
+type: software
+version: '1.4.0'
+authors:
+  - family-names: Gong
+    given-names: Zihao
+  - family-names: Li
+    given-names: Jiran
+  - family-names: Huo
+    given-names: Ke
+  - family-names: Han
+    given-names: Yubin
+  - family-names: Shi
+    given-names: Guangyu
+  - family-names: Xie
+    given-names: Yongqiang

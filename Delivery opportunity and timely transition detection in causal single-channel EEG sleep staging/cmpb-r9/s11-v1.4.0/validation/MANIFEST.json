@@ -1,0 +1,25 @@
+{
+  "clinical_outputs": "aggregate only",
+  "sha256": {
+    "R3_MGH_protocol.md": "8f3f2684d5f2b00568483ba1628d9e373e9aac0d9e07d200a534c9562904b6f0",
+    "R3_protocol.md": "dbbeecd84f5b28db809b79c65067423666d3ff3e856d9a1ba360b836447c6b2a",
+    "README.md": "36a86a83c42ce2e15c38cce145c54e4ef68ff39bc9ee9b4783f722b8588389ec",
+    "clinical_sensitivity.py": "e68453d2101c18d784d0594eda3fd565d4abdebc96ec9b12e96c4e357bf7d69b",
+    "example_missing_outputs.csv": "bb0022a0f93af54289bc129d0450ef0581d0db300050593520399dc9101e114a",
+    "examples/two_entries.csv": "09cb7c81b6cbb3d08994f1c84994d04bc3449a39109c5576e625134c41968e82",
+    "expected_missing_outputs.json": "60bf6bbeef533812b2b7db7c16236dec5d425ea41e7277057298f2708ef29521",
+    "mgh_full_replay.py": "50987c1f37f0e3130a6ec3d0ddd9a0ec4fec3e257a2210441425ce0b7297bd35",
+    "paired_deadline_contrast.py": "310370e26030f56acc9a74acdb9ea428cd0eb6a0ee45f76aff70bbf4f1e603f2",
+    "r3_boundaries.py": "62972f83a77e521b77c85997a09fb94b8bb906f60d1347b03864299d2673c648",
+    "render_workload.py": "8c25c25d970cd8b136b3c242ab32c25664a39a49a895956cae95978feb180dae",
+    "requirements-analysis.txt": "222752991637fe059c6086c5cfa84bcdaf29aa4050cb2060e61dfaa1ed52fb43",
+    "results/MGH_full_fixed_delay.json": "f3d27bc786c8b3dfdf873ecf8c65f6a8a5ce856c9d04c24a412be1547dc9ad37",
+    "results/N2_replay_sensitivity.json": "27f3da0304fef7ab71b0512ef8d50b2d0fec5f96f7b4557a2d0fc2699dd61c51",
+    "results/matched_mean_workload.csv": "6d0e74b9161d0ea61d0c00bb9b58492db709cc88f63f5cefbabb06b50813cca8",
+    "results/workload_grid.csv": "31dd47f21656174bbd0e0700236b03ea343541807d5031d68cd55c21954c9f5b",
+    "schedule_audit.py": "3c84e1fa6ceb11c711cb9a42ca8301ca7eb68cfebfdeb6d230dd0e9dc36a9dff",
+    "test_revision_counts.py": "f9dc57da5b2d526b2ac4449c98f06156c1b8561eb0102158f12d4a42d5303618",
+    "test_schedule_audit.py": "0d12a93aa64346fa9f931bcba7d83b5ed46ffd4fe6934fc1eb5c76b03e4c7f52"
+  },
+  "version": "1.0"
+}

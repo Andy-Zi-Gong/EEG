@@ -1,0 +1,568 @@
+{
+  "analysis": "exploratory readout-phase control; descriptive cohort aggregates only",
+  "bootstrap": {
+    "cluster": "participant",
+    "draws": 10000,
+    "pointwise": true,
+    "seed": 20261205
+  },
+  "calibration_ceiling_per_h": 6,
+  "checks": {
+    "complete_bootstrap_roster": true,
+    "deadline_invariant_alert_totals": true,
+    "gate_independence_cells": {
+      "isruc_r1": 388,
+      "mgh": 96
+    },
+    "nesting_asserted": true,
+    "scalar_recount_cells": {
+      "isruc_r1": 388,
+      "mgh": 96
+    },
+    "sealed_scorer_parity": true,
+    "segment_and_roster_asserted": true,
+    "stratum_support_matches_recall": true,
+    "translated_native_cutoffs": {
+      "isruc_r1": 84906,
+      "mgh": 20716
+    }
+  },
+  "cohort_order": [
+    "mgh",
+    "isruc_r1"
+  ],
+  "cohorts": {
+    "isruc_r1": {
+      "60000": {
+        "alert_rate_difference_per_h": [
+          -0.009160227467393912,
+          -0.10956415881192286,
+          0.09642318656372402
+        ],
+        "contrast_pp": [
+          10.933652436707199,
+          9.220081230961949,
+          12.773611348000642
+        ],
+        "levels": {
+          "half": {
+            "alert_rate_per_h": [
+              5.477020194342695,
+              4.889286442661999,
+              6.066542622949921
+            ],
+            "alerts": 3881,
+            "matches": 1088,
+            "opportunity": 4579,
+            "opportunity_pct": [
+              100.0,
+              100.0,
+              100.0
+            ],
+            "recall_pct": [
+              23.441373630629187,
+              20.72008198714264,
+              26.250634642813594
+            ],
+            "unmatched_per_h": [
+              3.9445438630403413,
+              3.483890115244129,
+              4.4132195024693415
+            ]
+          },
+          "native": {
+            "alert_rate_per_h": [
+              5.486180421810089,
+              4.885614020721377,
+              6.094038645539925
+            ],
+            "alerts": 3888,
+            "matches": 584,
+            "opportunity": 3292,
+            "opportunity_pct": [
+              72.92213227367941,
+              70.84084788168529,
+              74.92976087322837
+            ],
+            "recall_pct": [
+              12.507721193921988,
+              10.86354321733175,
+              14.22825182268279
+            ],
+            "unmatched_per_h": [
+              4.663834008308357,
+              4.145911488233074,
+              5.193411162541876
+            ]
+          }
+        },
+        "strata": {
+          "both": {
+            "entries_matches_native_half": [
+              3292,
+              584,
+              906
+            ],
+            "pp": [
+              7.0997765199456175,
+              5.746652299892993,
+              8.552274498736914
+            ]
+          },
+          "half_only": {
+            "entries_matches_native_half": [
+              1287,
+              0,
+              182
+            ],
+            "pp": [
+              3.8338759167615803,
+              3.030293054301085,
+              4.770681481741417
+            ]
+          },
+          "native_only": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "neither": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "60024": {
+        "alert_rate_difference_per_h": [
+          -0.009160227467393912,
+          -0.10956415881192286,
+          0.09642318656372402
+        ],
+        "contrast_pp": [
+          5.235190392745053,
+          3.635773159969466,
+          7.020166068835803
+        ],
+        "levels": {
+          "half": {
+            "alert_rate_per_h": [
+              5.477020194342695,
+              4.889286442661999,
+              6.066542622949921
+            ],
+            "alerts": 3881,
+            "matches": 1088,
+            "opportunity": 4579,
+            "opportunity_pct": [
+              100.0,
+              100.0,
+              100.0
+            ],
+            "recall_pct": [
+              23.441373630629187,
+              20.72008198714264,
+              26.250634642813594
+            ],
+            "unmatched_per_h": [
+              3.9445438630403413,
+              3.483890115244129,
+              4.4132195024693415
+            ]
+          },
+          "native": {
+            "alert_rate_per_h": [
+              5.486180421810089,
+              4.885614020721377,
+              6.094038645539925
+            ],
+            "alerts": 3888,
+            "matches": 850,
+            "opportunity": 3292,
+            "opportunity_pct": [
+              72.92213227367941,
+              70.84084788168529,
+              74.92976087322837
+            ],
+            "recall_pct": [
+              18.206183237884137,
+              16.05763053991553,
+              20.30447512371921
+            ],
+            "unmatched_per_h": [
+              4.290959722055236,
+              3.804690381985495,
+              4.79126693950586
+            ]
+          }
+        },
+        "strata": {
+          "both": {
+            "entries_matches_native_half": [
+              3292,
+              850,
+              906
+            ],
+            "pp": [
+              1.4013144759834717,
+              0.1491977382249418,
+              2.7361007344941792
+            ]
+          },
+          "half_only": {
+            "entries_matches_native_half": [
+              1287,
+              0,
+              182
+            ],
+            "pp": [
+              3.8338759167615803,
+              3.030293054301085,
+              4.770681481741417
+            ]
+          },
+          "native_only": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "neither": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "blocks": 230,
+      "bootstrap": {
+        "cluster": "participant",
+        "original_records": 97,
+        "retained_records": 97
+      },
+      "censored_entries": 0,
+      "dropped_incomplete_blocks": 6,
+      "entries": 4579,
+      "entries_off_30s_grid": 0,
+      "entries_sealed_reference": 4591,
+      "entries_selected": 4579,
+      "exposure_h": 705.5999999999999,
+      "gate_basis": "alert",
+      "participants": 97,
+      "readout_cutoffs_native_half": [
+        84672,
+        84672
+      ],
+      "records": 97,
+      "records_with_entries": 97,
+      "seal_sha256": "9357a8091dfc4a9a44855580da5176d5b7772bb8d77440269dadb408a0ea643e"
+    },
+    "mgh": {
+      "60000": {
+        "alert_rate_difference_per_h": [
+          0.07496349187049056,
+          -0.16458921605692253,
+          0.32067395491068035
+        ],
+        "contrast_pp": [
+          13.374523147421,
+          10.75874046215772,
+          16.03466437601629
+        ],
+        "levels": {
+          "half": {
+            "alert_rate_per_h": [
+              5.698637537899169,
+              5.026991382796213,
+              6.419172476198871
+            ],
+            "alerts": 986,
+            "matches": 300,
+            "opportunity": 981,
+            "opportunity_pct": [
+              100.0,
+              100.0,
+              100.0
+            ],
+            "recall_pct": [
+              30.104230334702937,
+              24.9404267370843,
+              35.19346511754761
+            ],
+            "unmatched_per_h": [
+              3.943698687718602,
+              3.2704448603738885,
+              4.654823161770756
+            ]
+          },
+          "native": {
+            "alert_rate_per_h": [
+              5.623674046028679,
+              4.8971712043291395,
+              6.410671052601453
+            ],
+            "alerts": 970,
+            "matches": 168,
+            "opportunity": 684,
+            "opportunity_pct": [
+              72.22433075556198,
+              68.46619629488568,
+              75.8637378313827
+            ],
+            "recall_pct": [
+              16.72970718728194,
+              12.885138810238532,
+              20.937837668224624
+            ],
+            "unmatched_per_h": [
+              4.638676931253947,
+              3.9393512014509473,
+              5.388180470998469
+            ]
+          }
+        },
+        "strata": {
+          "both": {
+            "entries_matches_native_half": [
+              684,
+              168,
+              252
+            ],
+            "pp": [
+              8.93711815038474,
+              6.43827778540752,
+              11.389621044663368
+            ]
+          },
+          "half_only": {
+            "entries_matches_native_half": [
+              297,
+              0,
+              48
+            ],
+            "pp": [
+              4.43740499703626,
+              3.0366319956845547,
+              5.8531807291707585
+            ]
+          },
+          "native_only": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "neither": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "60024": {
+        "alert_rate_difference_per_h": [
+          0.07496349187049056,
+          -0.16458921605692253,
+          0.32067395491068035
+        ],
+        "contrast_pp": [
+          7.5304934579302385,
+          4.705646621368519,
+          10.277039018948178
+        ],
+        "levels": {
+          "half": {
+            "alert_rate_per_h": [
+              5.698637537899169,
+              5.026991382796213,
+              6.419172476198871
+            ],
+            "alerts": 986,
+            "matches": 300,
+            "opportunity": 981,
+            "opportunity_pct": [
+              100.0,
+              100.0,
+              100.0
+            ],
+            "recall_pct": [
+              30.104230334702937,
+              24.9404267370843,
+              35.19346511754761
+            ],
+            "unmatched_per_h": [
+              3.943698687718602,
+              3.2704448603738885,
+              4.654823161770756
+            ]
+          },
+          "native": {
+            "alert_rate_per_h": [
+              5.623674046028679,
+              4.8971712043291395,
+              6.410671052601453
+            ],
+            "alerts": 970,
+            "matches": 220,
+            "opportunity": 684,
+            "opportunity_pct": [
+              72.22433075556198,
+              68.46619629488568,
+              75.8637378313827
+            ],
+            "recall_pct": [
+              22.5737368767727,
+              17.942851806317808,
+              27.527963920508355
+            ],
+            "unmatched_per_h": [
+              4.329517412685823,
+              3.62994845425079,
+              5.082114974051495
+            ]
+          }
+        },
+        "strata": {
+          "both": {
+            "entries_matches_native_half": [
+              684,
+              220,
+              252
+            ],
+            "pp": [
+              3.0930884608939793,
+              0.8242889851716328,
+              5.276861422991588
+            ]
+          },
+          "half_only": {
+            "entries_matches_native_half": [
+              297,
+              0,
+              48
+            ],
+            "pp": [
+              4.43740499703626,
+              3.0366319956845547,
+              5.8531807291707585
+            ]
+          },
+          "native_only": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "neither": {
+            "entries_matches_native_half": [
+              0,
+              0,
+              0
+            ],
+            "pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "blocks": 98,
+      "bootstrap": {
+        "cluster": "participant",
+        "original_records": 24,
+        "retained_records": 24
+      },
+      "censored_entries": 0,
+      "dropped_incomplete_blocks": 7,
+      "entries": 981,
+      "entries_off_30s_grid": 0,
+      "entries_sealed_reference": 984,
+      "entries_selected": 981,
+      "exposure_h": 171.78333333333333,
+      "gate_basis": "alert",
+      "participants": 24,
+      "readout_cutoffs_native_half": [
+        20614,
+        20614
+      ],
+      "records": 24,
+      "records_with_entries": 24,
+      "seal_sha256": "14188f1bbcc75b05c889534fad9dc802264471ed3c24f9772691660a7af3e7a2"
+    }
+  },
+  "deadlines_ms": [
+    60000,
+    60024
+  ],
+  "definitions": {
+    "contrast": "Half phase minus native phase, PSG-macro percentage points over records with at least one selected entry.",
+    "credit": "Cutoff strictly after entry, receipt strictly after entry and at or before the deadline, receipt strictly before the clipped end, one credit per entry through the earliest qualifying admitted alert.",
+    "entry": "Canonical fine/reference destination entry with T0 <= b < T1; documented end clipped to T1 and flagged when shortened.",
+    "gate": "Frozen 75-s refractory interval on cutoffs, pooled chronologically across blocks and carried across gaps; no recalibration.",
+    "gate_alert": "Primary gate basis: the interval applies to target-entering alert cutoffs, as in the sealed scorer.",
+    "half_phase": "Right cutoffs Ci + 15 s for i = 1..K-1, from even epochs o_i + 1 with predecessor o_i - 1 (half-phase 30-s readout).",
+    "native_block": "Maximal run of native 30-s grid samples (odd 15-s epochs 30 s apart); gaps are never bridged.",
+    "native_phase": "Right cutoffs C2..CK, each with its predecessor call 30 s earlier in the same block (epoch-aligned 30-s readout).",
+    "shared_interval": "Both readout phases are scored only inside (C0 + 30 s, CK] of a block, where C0 and CK are its first and last native cutoffs."
+  },
+  "gate_s": 75,
+  "gates_s_30_15": [
+    75,
+    165
+  ],
+  "limitation": "Both phases select calls from the same 15-s output stream. The 75-s interval was calibrated on the native phase. Reference annotations use a 30-s grid.",
+  "phase_names": [
+    "native",
+    "half"
+  ],
+  "protocol_sha256": "2b3029efba4def0dc7caa0ca01f3b7e7a2bcaaf696abaffa09a1b1da57bd3495",
+  "schema_version": 1,
+  "script_sha256": "b69368b9f7da89fc2a08261abfce59729e49ac4fa2f32d6fcf4b8bed012a3868"
+}

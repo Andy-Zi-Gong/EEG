@@ -1,0 +1,11 @@
+# Tested analysis environment, Python 3.9.12
+# schedule_audit.py and its tests use the Python standard library only.
+numpy==1.23.5
+scipy==1.10.1
+matplotlib==3.7.2
+# mgh_full_replay.py additionally uses the following dependencies.
+# The analyzed host had torch==1.12.1+cu113 in CPU mode.
+# Obtain a compatible 1.12.1 build from the official PyTorch distribution;
+# PyTorch's local build tag and platform dependencies vary.
+torch==1.12.1
+wfdb==4.1.2

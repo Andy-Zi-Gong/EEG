@@ -1,0 +1,2682 @@
+{
+  "analysis": "exploratory target-transfer demonstration; fixed receipts",
+  "bootstrap": {
+    "draws": 10000,
+    "pointwise": true,
+    "seed": 20261205,
+    "unit": "participant"
+  },
+  "calibration_ceiling_per_h": 1.8056833914790593,
+  "cohorts": {
+    "isruc_r1": {
+      "cells": {
+        "60000/frozen": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 808,
+                "matches": 88,
+                "sent": 1161,
+                "with_reserve": 81
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 13.961191074663171,
+                  "low": 7.7841426185498355,
+                  "mean": 10.7539872224991,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 11.459973021747595,
+                  "low": 6.306532585013958,
+                  "mean": 8.780846322086385,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.16040941610587886,
+                  "low": 0.08992355074183232,
+                  "mean": 0.12349891299770029,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 85.47453838020728,
+                  "low": 79.6754199563115,
+                  "mean": 82.65489427576341,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 10.800767931020621,
+                  "low": 5.8142889255810655,
+                  "mean": 8.206379077448222,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.7587494259926024,
+                  "low": 1.282712255235547,
+                  "mean": 1.5116888308610579,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 808,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 1021,
+                "matches": 120,
+                "sent": 1126,
+                "with_reserve": 105
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 14.953477335836997,
+                  "low": 9.14552229787167,
+                  "mean": 11.93823602302217,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 14.953477335836997,
+                  "low": 9.14552229787167,
+                  "mean": 11.93823602302217,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.2175754465278251,
+                  "low": 0.12566274411781428,
+                  "mean": 0.16887374730302465,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.826689557723525,
+                  "low": 1.3629615418963894,
+                  "mean": 1.587348817521736,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 13.59045164396162,
+                  "low": 8.032065384392935,
+                  "mean": 10.700681459413088,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.6320429444971942,
+                  "low": 1.2122385344028044,
+                  "mean": 1.4184750702187117,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 1021,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5964523281596452,
+                3.101554183521397
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 3.6828712295460746,
+              "low": -1.2769356864626273,
+              "mean": 1.1842488005230698,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 5.351954025758697,
+              "low": 1.0801816801416495,
+              "mean": 3.1573897009357865,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.07510925443441648,
+              "low": 0.01672979972652306,
+              "mean": 0.04537483430532435,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 0.012184081046097917,
+              "low": -0.11273454259677176,
+              "mean": -0.047838926337022115,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 20.324580043688506,
+              "low": 14.525461619792724,
+              "mean": 17.345105724236582,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 4.554797485994258,
+              "low": 0.5846973666057039,
+              "mean": 2.494302381964865,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": -0.030888212152788898,
+              "low": -0.16460902725635335,
+              "mean": -0.09321376064234646,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                808,
+                88,
+                110
+              ],
+              "recall_contribution_pp": {
+                "high": 4.547729029337614,
+                "low": 0.4375746388366852,
+                "mean": 2.4170457325432673,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                213,
+                0,
+                10
+              ],
+              "recall_contribution_pp": {
+                "high": 1.341038892614773,
+                "low": 0.24937212297140582,
+                "mean": 0.7403439683925187,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": true
+        },
+        "60000/ungated": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 808,
+                "matches": 88,
+                "sent": 1161,
+                "with_reserve": 81
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 13.961191074663171,
+                  "low": 7.7841426185498355,
+                  "mean": 10.7539872224991,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 11.459973021747595,
+                  "low": 6.306532585013958,
+                  "mean": 8.780846322086385,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.16040941610587886,
+                  "low": 0.08992355074183232,
+                  "mean": 0.12349891299770029,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 85.47453838020728,
+                  "low": 79.6754199563115,
+                  "mean": 82.65489427576341,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 10.800767931020621,
+                  "low": 5.8142889255810655,
+                  "mean": 8.206379077448222,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.7587494259926024,
+                  "low": 1.282712255235547,
+                  "mean": 1.5116888308610579,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 808,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 1021,
+                "matches": 179,
+                "sent": 1892,
+                "with_reserve": 154
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 21.133273659292723,
+                  "low": 14.116961777572063,
+                  "mean": 17.586234062280326,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 21.133273659292723,
+                  "low": 14.116961777572063,
+                  "mean": 17.586234062280326,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.3173964352681198,
+                  "low": 0.19326907049635658,
+                  "mean": 0.25184999805741,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 3.0852366759662995,
+                  "low": 2.2674100795393466,
+                  "mean": 2.6642236152347123,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 18.96992188246405,
+                  "low": 12.389072968988309,
+                  "mean": 15.631400208162457,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 2.793307228525015,
+                  "low": 2.045281067509296,
+                  "mean": 2.4123736171773027,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 1021,
+              "workload_q10_median_q90": [
+                0.0,
+                2.4922118380062304,
+                5.37159991432855
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 9.064246876325187,
+              "low": 4.690680213841809,
+              "mean": 6.832246839781225,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 11.026897476247543,
+              "low": 6.744684292466442,
+              "mean": 8.805387740193941,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.16770259701702267,
+              "low": 0.09459570241446573,
+              "mean": 0.12835108505970969,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 1.2091165683451015,
+              "low": 0.8553489444192762,
+              "mean": 1.0290358713759544,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 20.324580043688506,
+              "low": 14.525461619792724,
+              "mean": 17.345105724236582,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 9.44907085201516,
+              "low": 5.5397404714824185,
+              "mean": 7.425021130714234,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 1.0614097774640727,
+              "low": 0.7424414275127369,
+              "mean": 0.9006847863162446,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                808,
+                88,
+                160
+              ],
+              "recall_contribution_pp": {
+                "high": 9.478533668953059,
+                "low": 5.437445580610671,
+                "mean": 7.379980976137999,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                213,
+                0,
+                19
+              ],
+              "recall_contribution_pp": {
+                "high": 2.238812708944996,
+                "low": 0.7305040413792095,
+                "mean": 1.425406764055942,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": false
+        },
+        "60024/frozen": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 808,
+                "matches": 146,
+                "sent": 1161,
+                "with_reserve": 134
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 22.748432431282048,
+                  "low": 14.686627652814341,
+                  "mean": 18.630121186149875,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 18.38970807206154,
+                  "low": 11.73856739625129,
+                  "mean": 14.992776390662636,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.25418865396100576,
+                  "low": 0.1587815273504024,
+                  "mean": 0.20448219371086337,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 85.47453838020728,
+                  "low": 79.6754199563115,
+                  "mean": 82.65489427576341,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 17.37478376725882,
+                  "low": 10.899911470781493,
+                  "mean": 14.04258857196235,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.6717052797351186,
+                  "low": 1.2089251812202897,
+                  "mean": 1.4307055501478947,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 808,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 1021,
+                "matches": 147,
+                "sent": 1126,
+                "with_reserve": 131
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 18.057381975040077,
+                  "low": 11.597051324187936,
+                  "mean": 14.713516921858119,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 18.057381975040077,
+                  "low": 11.597051324187936,
+                  "mean": 14.713516921858119,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.2615687499744438,
+                  "low": 0.1577331736056719,
+                  "mean": 0.20658172011846923,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.826689557723525,
+                  "low": 1.3629615418963894,
+                  "mean": 1.587348817521736,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 16.647250818829086,
+                  "low": 10.37116588504994,
+                  "mean": 13.396660217091224,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.5892345523078262,
+                  "low": 1.1790627803991127,
+                  "mean": 1.3807670974032666,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 1021,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5964523281596452,
+                3.101554183521397
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": -1.5928178236294734,
+              "low": -6.43712065004551,
+              "mean": -3.916604264291754,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 1.4102379718706313,
+              "low": -1.987242491465654,
+              "mean": -0.2792594688045159,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.027128034640520986,
+              "low": -0.022677347419091866,
+              "mean": 0.0020995264076057937,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 0.012184081046097917,
+              "low": -0.11273454259677176,
+              "mean": -0.047838926337022115,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 20.324580043688506,
+              "low": 14.525461619792724,
+              "mean": 17.345105724236582,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 0.8522597655797003,
+              "low": -2.154037210567944,
+              "mean": -0.6459283548711231,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 0.012512020512317609,
+              "low": -0.12046065132327946,
+              "mean": -0.049938452744627895,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                808,
+                146,
+                137
+              ],
+              "recall_contribution_pp": {
+                "high": 0.5881148761546675,
+                "low": -2.6750683235270185,
+                "mean": -1.0196034371970346,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                213,
+                0,
+                10
+              ],
+              "recall_contribution_pp": {
+                "high": 1.341038892614773,
+                "low": 0.24937212297140582,
+                "mean": 0.7403439683925187,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": true
+        },
+        "60024/ungated": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 808,
+                "matches": 146,
+                "sent": 1161,
+                "with_reserve": 134
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 22.748432431282048,
+                  "low": 14.686627652814341,
+                  "mean": 18.630121186149875,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 18.38970807206154,
+                  "low": 11.73856739625129,
+                  "mean": 14.992776390662636,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.25418865396100576,
+                  "low": 0.1587815273504024,
+                  "mean": 0.20448219371086337,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 85.47453838020728,
+                  "low": 79.6754199563115,
+                  "mean": 82.65489427576341,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 17.37478376725882,
+                  "low": 10.899911470781493,
+                  "mean": 14.04258857196235,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.6717052797351186,
+                  "low": 1.2089251812202897,
+                  "mean": 1.4307055501478947,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 808,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 1021,
+                "matches": 209,
+                "sent": 1892,
+                "with_reserve": 182
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 24.427437502726786,
+                  "low": 16.816192264135722,
+                  "mean": 20.557268520271894,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 24.427437502726786,
+                  "low": 16.816192264135722,
+                  "mean": 20.557268520271894,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.3643068409518772,
+                  "low": 0.2291399628315818,
+                  "mean": 0.29343867028243975,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 3.0852366759662995,
+                  "low": 2.2674100795393466,
+                  "mean": 2.6642236152347123,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 22.069132274717006,
+                  "low": 14.82021271863345,
+                  "mean": 18.449494822492532,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 2.7475831510548363,
+                  "low": 2.0096485635095953,
+                  "mean": 2.370784944952273,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 1021,
+              "workload_q10_median_q90": [
+                0.0,
+                2.4922118380062304,
+                5.37159991432855
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 3.804482479497666,
+              "low": 0.015749127144477414,
+              "mean": 1.927147334122021,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 7.241966173516811,
+              "low": 4.032612431994495,
+              "mean": 5.56449212960926,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.12247879919170111,
+              "low": 0.06160909435853475,
+              "mean": 0.08895647657157629,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 1.2091165683451015,
+              "low": 0.8553489444192762,
+              "mean": 1.0290358713759544,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 20.324580043688506,
+              "low": 14.525461619792724,
+              "mean": 17.345105724236582,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 5.751707310040175,
+              "low": 3.1325298296317454,
+              "mean": 4.406906250530186,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 1.1030612883886668,
+              "low": 0.7809868539999167,
+              "mean": 0.9400793948043781,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                808,
+                146,
+                190
+              ],
+              "recall_contribution_pp": {
+                "high": 5.540078657024533,
+                "low": 2.821783796038615,
+                "mean": 4.139085365553317,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                213,
+                0,
+                19
+              ],
+              "recall_contribution_pp": {
+                "high": 2.238812708944996,
+                "low": 0.7305040413792095,
+                "mean": 1.425406764055942,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": false
+        }
+      },
+      "entries": 1021,
+      "n2_parity": true,
+      "observed_exits": 1001,
+      "psgs": 97,
+      "psgs_with_entries": 97,
+      "scored_edge_hours": 707.55
+    },
+    "isruc_r2": {
+      "cells": {
+        "60000/frozen": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 633,
+                "matches": 73,
+                "sent": 1161,
+                "with_reserve": 68
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 14.832278617716762,
+                  "low": 8.351049008265504,
+                  "mean": 11.455766455766456,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 13.616890691910685,
+                  "low": 7.679107858409316,
+                  "mean": 10.499101512699097,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.1354079502952581,
+                  "low": 0.07408909770711021,
+                  "mean": 0.10272312169239217,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 95.28564380207422,
+                  "low": 90.86618105499194,
+                  "mean": 93.21099758755285,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 13.163039507200544,
+                  "low": 7.1522971279125755,
+                  "mean": 9.9929495890214,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.781379664291878,
+                  "low": 1.3009810739039256,
+                  "mean": 1.5324646221663663,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 633,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 701,
+                "matches": 70,
+                "sent": 1126,
+                "with_reserve": 63
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 13.300645179266757,
+                  "low": 7.667230483996393,
+                  "mean": 10.319512468019402,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 13.300645179266757,
+                  "low": 7.667230483996393,
+                  "mean": 10.319512468019402,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.1259552605026446,
+                  "low": 0.072208841471702,
+                  "mean": 0.09724956888153065,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.826689557723525,
+                  "low": 1.3629615418963894,
+                  "mean": 1.587348817521736,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 12.786108042873503,
+                  "low": 7.1616015553648875,
+                  "mean": 9.83383716453393,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.717084321824208,
+                  "low": 1.276287088626973,
+                  "mean": 1.4900992486402058,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 701,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5964523281596452,
+                3.101554183521397
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 2.0147302656856514,
+              "low": -4.396332545283843,
+              "mean": -1.1362539877470559,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 2.7568151054420156,
+              "low": -3.230876955725872,
+              "mean": -0.1795890446796955,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.014965133155471407,
+              "low": -0.02694513158509044,
+              "mean": -0.005473552810861542,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 0.012184081046097917,
+              "low": -0.11273454259677176,
+              "mean": -0.047838926337022115,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 9.133818945008064,
+              "low": 4.7143561979257855,
+              "mean": 6.789002412447133,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 2.7854877081681204,
+              "low": -3.2153302320383728,
+              "mean": -0.159112424487469,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 0.022394652343673712,
+              "low": -0.11067334467663495,
+              "mean": -0.04236537352616055,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                633,
+                73,
+                69
+              ],
+              "recall_contribution_pp": {
+                "high": 2.704126895737275,
+                "low": -3.284030631946558,
+                "mean": -0.22644940081840192,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                68,
+                0,
+                1
+              ],
+              "recall_contribution_pp": {
+                "high": 0.14058106841611998,
+                "low": 0.0,
+                "mean": 0.046860356138706656,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": true
+        },
+        "60000/ungated": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 633,
+                "matches": 73,
+                "sent": 1161,
+                "with_reserve": 68
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 14.832278617716762,
+                  "low": 8.351049008265504,
+                  "mean": 11.455766455766456,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 13.616890691910685,
+                  "low": 7.679107858409316,
+                  "mean": 10.499101512699097,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.1354079502952581,
+                  "low": 0.07408909770711021,
+                  "mean": 0.10272312169239217,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 95.28564380207422,
+                  "low": 90.86618105499194,
+                  "mean": 93.21099758755285,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 13.163039507200544,
+                  "low": 7.1522971279125755,
+                  "mean": 9.9929495890214,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.781379664291878,
+                  "low": 1.3009810739039256,
+                  "mean": 1.5324646221663663,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 633,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 701,
+                "matches": 123,
+                "sent": 1892,
+                "with_reserve": 113
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 21.67692075077429,
+                  "low": 14.366392731572255,
+                  "mean": 17.882305118352043,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 21.67692075077429,
+                  "low": 14.366392731572255,
+                  "mean": 17.882305118352043,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.21944825324849151,
+                  "low": 0.1322452704917473,
+                  "mean": 0.17261814994549696,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 3.0852366759662995,
+                  "low": 2.2674100795393466,
+                  "mean": 2.6642236152347123,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 20.961302332280827,
+                  "low": 13.61651841315457,
+                  "mean": 17.147265776842744,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 2.890328411471469,
+                  "low": 2.112766627633379,
+                  "mean": 2.491605465289216,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 701,
+              "workload_q10_median_q90": [
+                0.0,
+                2.4922118380062304,
+                5.37159991432855
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 8.80411834235599,
+              "low": 4.262479065647391,
+              "mean": 6.426538662585588,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 9.761466432558237,
+              "low": 5.237313409671658,
+              "mean": 7.383203605652948,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.09162247972584416,
+              "low": 0.050230845784007105,
+              "mean": 0.06989502825310476,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 1.2091165683451015,
+              "low": 0.8553489444192762,
+              "mean": 1.0290358713759544,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 9.133818945008064,
+              "low": 4.7143561979257855,
+              "mean": 6.789002412447133,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 9.498845977905258,
+              "low": 5.00384366492614,
+              "mean": 7.154316187821343,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 1.1302058090136664,
+              "low": 0.7920989568228166,
+              "mean": 0.9591408431228496,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                633,
+                73,
+                121
+              ],
+              "recall_contribution_pp": {
+                "high": 9.572445332987902,
+                "low": 5.052046110513494,
+                "mean": 7.207477270132799,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                68,
+                0,
+                2
+              ],
+              "recall_contribution_pp": {
+                "high": 0.48061152764760584,
+                "low": 0.0,
+                "mean": 0.17572633552014996,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": false
+        },
+        "60024/frozen": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 633,
+                "matches": 115,
+                "sent": 1161,
+                "with_reserve": 107
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 22.353267007906183,
+                  "low": 14.379562590902799,
+                  "mean": 18.147293714304027,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 20.83664255990287,
+                  "low": 13.250205961090694,
+                  "mean": 16.834836816617834,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.20422060290432076,
+                  "low": 0.12195671485889258,
+                  "mean": 0.16052396601398275,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 95.28564380207422,
+                  "low": 90.86618105499194,
+                  "mean": 93.21099758755285,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 19.87477137301613,
+                  "low": 12.185065221147696,
+                  "mean": 15.82062706618341,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.7225305116256058,
+                  "low": 1.2486905648605533,
+                  "mean": 1.4746637778447753,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 633,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 701,
+                "matches": 91,
+                "sent": 1126,
+                "with_reserve": 83
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 16.949446525055304,
+                  "low": 10.043579988167616,
+                  "mean": 13.28262753164993,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 16.949446525055304,
+                  "low": 10.043579988167616,
+                  "mean": 13.28262753164993,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.16031744006669096,
+                  "low": 0.09578226312831174,
+                  "mean": 0.12642812929357208,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.826689557723525,
+                  "low": 1.3629615418963894,
+                  "mean": 1.587348817521736,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 16.344548662914285,
+                  "low": 9.431705546596232,
+                  "mean": 12.668086248783016,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.6856836821263195,
+                  "low": 1.248524252952061,
+                  "mean": 1.4609206882281642,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 701,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5964523281596452,
+                3.101554183521397
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": -2.2003705107153384,
+              "low": -7.779017053768208,
+              "mean": -4.864666182654096,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": -1.1803256621622247,
+              "low": -6.139110064156721,
+              "mean": -3.5522092849679057,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": -0.012999609962145933,
+              "low": -0.058110416563117384,
+              "mean": -0.03409583672041065,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 0.012184081046097917,
+              "low": -0.11273454259677176,
+              "mean": -0.047838926337022115,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 9.133818945008064,
+              "low": 4.7143561979257855,
+              "mean": 6.789002412447133,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": -0.6341568802686832,
+              "low": -5.834947524480497,
+              "mean": -3.152540817400398,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 0.052042876291727415,
+              "low": -0.08058982697725733,
+              "mean": -0.013743089616611456,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                633,
+                115,
+                90
+              ],
+              "recall_contribution_pp": {
+                "high": -1.214078402933718,
+                "low": -6.180494578001688,
+                "mean": -3.5990696411066128,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                68,
+                0,
+                1
+              ],
+              "recall_contribution_pp": {
+                "high": 0.14058106841611998,
+                "low": 0.0,
+                "mean": 0.046860356138706656,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": true
+        },
+        "60024/ungated": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 633,
+                "matches": 115,
+                "sent": 1161,
+                "with_reserve": 107
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 22.353267007906183,
+                  "low": 14.379562590902799,
+                  "mean": 18.147293714304027,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 20.83664255990287,
+                  "low": 13.250205961090694,
+                  "mean": 16.834836816617834,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.20422060290432076,
+                  "low": 0.12195671485889258,
+                  "mean": 0.16052396601398275,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 1.897907986867958,
+                  "low": 1.3924896951247905,
+                  "mean": 1.635187743858758,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 95.28564380207422,
+                  "low": 90.86618105499194,
+                  "mean": 93.21099758755285,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 19.87477137301613,
+                  "low": 12.185065221147696,
+                  "mean": 15.82062706618341,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 1.7225305116256058,
+                  "low": 1.2486905648605533,
+                  "mean": 1.4746637778447753,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 633,
+              "workload_q10_median_q90": [
+                0.0,
+                1.5645371577574967,
+                2.9309227358007846
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 701,
+                "matches": 149,
+                "sent": 1892,
+                "with_reserve": 137
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 25.486056905826725,
+                  "low": 17.333682679843363,
+                  "mean": 21.24999472226632,
+                  "supported_psgs": 97
+                },
+                "confirmed_recall_pct": {
+                  "high": 25.486056905826725,
+                  "low": 17.333682679843363,
+                  "mean": 21.24999472226632,
+                  "supported_psgs": 97
+                },
+                "matched_per_h": {
+                  "high": 0.26054273769430636,
+                  "low": 0.16214803718572607,
+                  "mean": 0.20842765170431699,
+                  "supported_psgs": 97
+                },
+                "notifications_per_h": {
+                  "high": 3.0852366759662995,
+                  "low": 2.2674100795393466,
+                  "mean": 2.6642236152347123,
+                  "supported_psgs": 97
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 97
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 24.64742848641267,
+                  "low": 16.435887210904987,
+                  "mean": 20.35054016568414,
+                  "supported_psgs": 97
+                },
+                "unmatched_per_h": {
+                  "high": 2.8523556206054925,
+                  "low": 2.0803155238339466,
+                  "mean": 2.4557959635303956,
+                  "supported_psgs": 97
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 701,
+              "workload_q10_median_q90": [
+                0.0,
+                2.4922118380062304,
+                5.37159991432855
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 4.884905901658479,
+              "low": 1.493363466923723,
+              "mean": 3.102701007962295,
+              "supported_psgs": 97
+            },
+            "confirmed_recall_pct": {
+              "high": 6.197082065838732,
+              "low": 2.834091891637217,
+              "mean": 4.415157905648485,
+              "supported_psgs": 97
+            },
+            "matched_per_h": {
+              "high": 0.0652771514975995,
+              "low": 0.032351011712587745,
+              "mean": 0.04790368569033425,
+              "supported_psgs": 97
+            },
+            "notifications_per_h": {
+              "high": 1.2091165683451015,
+              "low": 0.8553489444192762,
+              "mean": 1.0290358713759544,
+              "supported_psgs": 97
+            },
+            "opportunity_pct": {
+              "high": 9.133818945008064,
+              "low": 4.7143561979257855,
+              "mean": 6.789002412447133,
+              "supported_psgs": 97
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 6.40049279901084,
+              "low": 2.8645905926833763,
+              "mean": 4.529913099500728,
+              "supported_psgs": 97
+            },
+            "unmatched_per_h": {
+              "high": 1.1546081528931573,
+              "low": 0.8135222828901526,
+              "mean": 0.9811321856856201,
+              "supported_psgs": 97
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                633,
+                115,
+                147
+              ],
+              "recall_contribution_pp": {
+                "high": 6.024930536639565,
+                "low": 2.6718424796655333,
+                "mean": 4.239431570128335,
+                "supported_psgs": 97
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                68,
+                0,
+                2
+              ],
+              "recall_contribution_pp": {
+                "high": 0.48061152764760584,
+                "low": 0.0,
+                "mean": 0.17572633552014996,
+                "supported_psgs": 97
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 97
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": false
+        }
+      },
+      "entries": 701,
+      "n2_parity": true,
+      "observed_exits": 683,
+      "psgs": 97,
+      "psgs_with_entries": 97,
+      "scored_edge_hours": 707.55
+    },
+    "mgh": {
+      "cells": {
+        "60000/frozen": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 182,
+                "matches": 16,
+                "sent": 265,
+                "with_reserve": 13
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 13.458508403361344,
+                  "low": 2.901785714285715,
+                  "mean": 7.5995615637559375,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 7.26502833140461,
+                  "low": 1.5732775323568162,
+                  "mean": 4.111675169720317,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.1698541366781226,
+                  "low": 0.03990142505320141,
+                  "mean": 0.09938492116222047,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 1.9170870791554517,
+                  "low": 1.1929564110586128,
+                  "mean": 1.5382593978691028,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 67.81074980963088,
+                  "low": 52.99916030311993,
+                  "mean": 60.07026063319848,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 6.628823697307518,
+                  "low": 1.1510596564944393,
+                  "mean": 3.5407834223579804,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 1.8104025487468727,
+                  "low": 1.100599067065878,
+                  "mean": 1.4388744767068822,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 182,
+              "workload_q10_median_q90": [
+                0.5138723994958813,
+                1.3337900965431329,
+                2.8991877687529857
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 311,
+                "matches": 20,
+                "sent": 267,
+                "with_reserve": 13
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 8.309473179510986,
+                  "low": 2.0573213678832283,
+                  "mean": 4.909938326206535,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 8.309473179510986,
+                  "low": 2.0573213678832283,
+                  "mean": 4.909938326206535,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.2039569365425976,
+                  "low": 0.048100948153611954,
+                  "mean": 0.12127280213346596,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 1.963897413741282,
+                  "low": 1.1747463495859198,
+                  "mean": 1.5468648413857249,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 6.639690731579908,
+                  "low": 0.8838383838383838,
+                  "mean": 3.3939452181418153,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 1.8409281536606157,
+                  "low": 1.0597364556425188,
+                  "mean": 1.425592039252259,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 311,
+              "workload_q10_median_q90": [
+                0.4010594210575515,
+                1.2648681175408685,
+                2.8669418718876165
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": -0.17327197965958765,
+              "low": -5.831541756290361,
+              "mean": -2.689623237549403,
+              "supported_psgs": 23
+            },
+            "confirmed_recall_pct": {
+              "high": 1.8562950649017589,
+              "low": -0.21156562287077002,
+              "mean": 0.7982631564862188,
+              "supported_psgs": 23
+            },
+            "matched_per_h": {
+              "high": 0.04861636102655762,
+              "low": -0.0013154603098989859,
+              "mean": 0.0218878809712455,
+              "supported_psgs": 24
+            },
+            "notifications_per_h": {
+              "high": 0.13701030385970134,
+              "low": -0.11253601670386547,
+              "mean": 0.008605443516622171,
+              "supported_psgs": 24
+            },
+            "opportunity_pct": {
+              "high": 47.000839696880064,
+              "low": 32.18925019036911,
+              "mean": 39.92973936680152,
+              "supported_psgs": 23
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 0.5840083937110777,
+              "low": -0.947982498784638,
+              "mean": -0.14683820421616486,
+              "supported_psgs": 23
+            },
+            "unmatched_per_h": {
+              "high": 0.11823233287343216,
+              "low": -0.13767896850162345,
+              "mean": -0.01328243745462331,
+              "supported_psgs": 24
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                182,
+                16,
+                15
+              ],
+              "recall_contribution_pp": {
+                "high": 0.3952569169960474,
+                "low": -1.0177337194309992,
+                "mean": -0.264347017377152,
+                "supported_psgs": 23
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                129,
+                0,
+                5
+              ],
+              "recall_contribution_pp": {
+                "high": 2.00377189787356,
+                "low": 0.28622372372372373,
+                "mean": 1.0626101738633709,
+                "supported_psgs": 23
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": true
+        },
+        "60000/ungated": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 182,
+                "matches": 16,
+                "sent": 265,
+                "with_reserve": 13
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 13.458508403361344,
+                  "low": 2.901785714285715,
+                  "mean": 7.5995615637559375,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 7.26502833140461,
+                  "low": 1.5732775323568162,
+                  "mean": 4.111675169720317,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.1698541366781226,
+                  "low": 0.03990142505320141,
+                  "mean": 0.09938492116222047,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 1.9170870791554517,
+                  "low": 1.1929564110586128,
+                  "mean": 1.5382593978691028,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 67.81074980963088,
+                  "low": 52.99916030311993,
+                  "mean": 60.07026063319848,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 6.628823697307518,
+                  "low": 1.1510596564944393,
+                  "mean": 3.5407834223579804,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 1.8104025487468727,
+                  "low": 1.100599067065878,
+                  "mean": 1.4388744767068822,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 182,
+              "workload_q10_median_q90": [
+                0.5138723994958813,
+                1.3337900965431329,
+                2.8991877687529857
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 311,
+                "matches": 28,
+                "sent": 435,
+                "with_reserve": 17
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 12.223950016369294,
+                  "low": 4.207712513193798,
+                  "mean": 8.04199555033537,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 12.223950016369294,
+                  "low": 4.207712513193798,
+                  "mean": 8.04199555033537,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.27948476685783247,
+                  "low": 0.07740701530153692,
+                  "mean": 0.17052146705229076,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 3.265631836233083,
+                  "low": 1.8628987222289777,
+                  "mean": 2.514678428636394,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 7.405566871098142,
+                  "low": 1.3813765811847656,
+                  "mean": 4.082345778665138,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 3.0980506988470022,
+                  "low": 1.7002923332551712,
+                  "mean": 2.3441569615841034,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 311,
+              "workload_q10_median_q90": [
+                0.6809584644626554,
+                2.11730376422527,
+                4.652349938391128
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 4.586391355032589,
+              "low": -3.410341168360663,
+              "mean": 0.4424339865794331,
+              "supported_psgs": 23
+            },
+            "confirmed_recall_pct": {
+              "high": 7.264141644065488,
+              "low": 1.4488027186228216,
+              "mean": 3.930320380615054,
+              "supported_psgs": 23
+            },
+            "matched_per_h": {
+              "high": 0.12368936261737028,
+              "low": 0.030220688020142477,
+              "mean": 0.0711365458900703,
+              "supported_psgs": 24
+            },
+            "notifications_per_h": {
+              "high": 1.3911486421959658,
+              "low": 0.6308954353286256,
+              "mean": 0.9764190307672912,
+              "supported_psgs": 24
+            },
+            "opportunity_pct": {
+              "high": 47.000839696880064,
+              "low": 32.18925019036911,
+              "mean": 39.92973936680152,
+              "supported_psgs": 23
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 1.3758323540932238,
+              "low": 0.0,
+              "mean": 0.5415623563071579,
+              "supported_psgs": 23
+            },
+            "unmatched_per_h": {
+              "high": 1.330197209296175,
+              "low": 0.5603671189192593,
+              "mean": 0.9052824848772208,
+              "supported_psgs": 24
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                182,
+                16,
+                20
+              ],
+              "recall_contribution_pp": {
+                "high": 1.4642650672062434,
+                "low": 0.0,
+                "mean": 0.6798080188494956,
+                "supported_psgs": 23
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                129,
+                0,
+                8
+              ],
+              "recall_contribution_pp": {
+                "high": 6.586960239553749,
+                "low": 0.8786394992779721,
+                "mean": 3.250512361765559,
+                "supported_psgs": 23
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": false
+        },
+        "60024/frozen": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 182,
+                "matches": 26,
+                "sent": 265,
+                "with_reserve": 22
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 17.34069578918524,
+                  "low": 3.9502164502164505,
+                  "mean": 10.249969553038607,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 10.063584559025458,
+                  "low": 2.1259531286269255,
+                  "mean": 5.782644482188572,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.2835232975907306,
+                  "low": 0.05020370806751951,
+                  "mean": 0.15605992800078913,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 1.9170870791554517,
+                  "low": 1.1929564110586128,
+                  "mean": 1.5382593978691028,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 67.81074980963088,
+                  "low": 52.99916030311993,
+                  "mean": 60.07026063319848,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 9.00471762284422,
+                  "low": 1.6712364538451496,
+                  "mean": 5.022716818002039,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 1.7467171015198466,
+                  "low": 1.050187820454845,
+                  "mean": 1.3821994698683138,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 182,
+              "workload_q10_median_q90": [
+                0.5138723994958813,
+                1.3337900965431329,
+                2.8991877687529857
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 311,
+                "matches": 29,
+                "sent": 267,
+                "with_reserve": 21
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 10.688762096136708,
+                  "low": 2.6342607200983164,
+                  "mean": 6.3918717218505945,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 10.688762096136708,
+                  "low": 2.6342607200983164,
+                  "mean": 6.3918717218505945,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.3083945420543545,
+                  "low": 0.0597559598086236,
+                  "mean": 0.17235496780872364,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 1.963897413741282,
+                  "low": 1.1747463495859198,
+                  "mean": 1.5468648413857249,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 8.707739867931348,
+                  "low": 1.383399209486166,
+                  "mean": 4.686842696961678,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 1.7912157767033063,
+                  "low": 1.012864741094934,
+                  "mean": 1.3745098735770014,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 311,
+              "workload_q10_median_q90": [
+                0.4010594210575515,
+                1.2648681175408685,
+                2.8669418718876165
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": -0.8725549398503368,
+              "low": -7.3110875675271,
+              "mean": -3.8580978311880125,
+              "supported_psgs": 23
+            },
+            "confirmed_recall_pct": {
+              "high": 1.6192289262142197,
+              "low": -0.34536541889483074,
+              "mean": 0.6092272396620222,
+              "supported_psgs": 23
+            },
+            "matched_per_h": {
+              "high": 0.03941794137120307,
+              "low": -0.0060277487297620376,
+              "mean": 0.016295039807934533,
+              "supported_psgs": 24
+            },
+            "notifications_per_h": {
+              "high": 0.13701030385970134,
+              "low": -0.11253601670386547,
+              "mean": 0.008605443516622171,
+              "supported_psgs": 24
+            },
+            "opportunity_pct": {
+              "high": 47.000839696880064,
+              "low": 32.18925019036911,
+              "mean": 39.92973936680152,
+              "supported_psgs": 23
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 0.23501762632197407,
+              "low": -1.0572035939683,
+              "mean": -0.3358741210403615,
+              "supported_psgs": 23
+            },
+            "unmatched_per_h": {
+              "high": 0.12216855843080725,
+              "low": -0.13155022669344293,
+              "mean": -0.007689596291312356,
+              "supported_psgs": 24
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                182,
+                26,
+                24
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": -1.1461299395791376,
+                "mean": -0.4533829342013486,
+                "supported_psgs": 23
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                129,
+                0,
+                5
+              ],
+              "recall_contribution_pp": {
+                "high": 2.00377189787356,
+                "low": 0.28622372372372373,
+                "mean": 1.0626101738633709,
+                "supported_psgs": 23
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": true
+        },
+        "60024/ungated": {
+          "levels_30_15": [
+            {
+              "counts": {
+                "eligible": 182,
+                "matches": 26,
+                "sent": 265,
+                "with_reserve": 22
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 17.34069578918524,
+                  "low": 3.9502164502164505,
+                  "mean": 10.249969553038607,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 10.063584559025458,
+                  "low": 2.1259531286269255,
+                  "mean": 5.782644482188572,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.2835232975907306,
+                  "low": 0.05020370806751951,
+                  "mean": 0.15605992800078913,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 1.9170870791554517,
+                  "low": 1.1929564110586128,
+                  "mean": 1.5382593978691028,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 67.81074980963088,
+                  "low": 52.99916030311993,
+                  "mean": 60.07026063319848,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 9.00471762284422,
+                  "low": 1.6712364538451496,
+                  "mean": 5.022716818002039,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 1.7467171015198466,
+                  "low": 1.050187820454845,
+                  "mean": 1.3821994698683138,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 182,
+              "workload_q10_median_q90": [
+                0.5138723994958813,
+                1.3337900965431329,
+                2.8991877687529857
+              ]
+            },
+            {
+              "counts": {
+                "eligible": 311,
+                "matches": 37,
+                "sent": 435,
+                "with_reserve": 25
+              },
+              "metrics": {
+                "conditional_recall_pct": {
+                  "high": 14.502445463450846,
+                  "low": 4.8752776541056315,
+                  "mean": 9.52392894597943,
+                  "supported_psgs": 23
+                },
+                "confirmed_recall_pct": {
+                  "high": 14.502445463450846,
+                  "low": 4.8752776541056315,
+                  "mean": 9.52392894597943,
+                  "supported_psgs": 23
+                },
+                "matched_per_h": {
+                  "high": 0.3828256831298712,
+                  "low": 0.0868254502445452,
+                  "mean": 0.22160363272754846,
+                  "supported_psgs": 24
+                },
+                "notifications_per_h": {
+                  "high": 3.265631836233083,
+                  "low": 1.8628987222289777,
+                  "mean": 2.514678428636394,
+                  "supported_psgs": 24
+                },
+                "opportunity_pct": {
+                  "high": 100.0,
+                  "low": 100.0,
+                  "mean": 100.0,
+                  "supported_psgs": 23
+                },
+                "recall_with_30s_reserve_pct": {
+                  "high": 9.552367363668514,
+                  "low": 1.7822169996083042,
+                  "mean": 5.3752432574850015,
+                  "supported_psgs": 23
+                },
+                "unmatched_per_h": {
+                  "high": 3.0525277244354276,
+                  "low": 1.6471467716163506,
+                  "mean": 2.2930747959088458,
+                  "supported_psgs": 24
+                }
+              },
+              "nominal_opportunity_count_on_emitted": 311,
+              "workload_q10_median_q90": [
+                0.6809584644626554,
+                2.11730376422527,
+                4.652349938391128
+              ]
+            }
+          ],
+          "paired_15_minus_30": {
+            "conditional_recall_pct": {
+              "high": 3.634518250646766,
+              "low": -4.749614750713695,
+              "mean": -0.7260406070591772,
+              "supported_psgs": 23
+            },
+            "confirmed_recall_pct": {
+              "high": 7.092641771749827,
+              "low": 1.255660366913564,
+              "mean": 3.7412844637908576,
+              "supported_psgs": 23
+            },
+            "matched_per_h": {
+              "high": 0.1185992755288996,
+              "low": 0.024847551786292044,
+              "mean": 0.06554370472675934,
+              "supported_psgs": 24
+            },
+            "notifications_per_h": {
+              "high": 1.3911486421959658,
+              "low": 0.6308954353286256,
+              "mean": 0.9764190307672912,
+              "supported_psgs": 24
+            },
+            "opportunity_pct": {
+              "high": 47.000839696880064,
+              "low": 32.18925019036911,
+              "mean": 39.92973936680152,
+              "supported_psgs": 23
+            },
+            "recall_with_30s_reserve_pct": {
+              "high": 1.1056511056511054,
+              "low": 0.0,
+              "mean": 0.3525264394829611,
+              "supported_psgs": 23
+            },
+            "unmatched_per_h": {
+              "high": 1.333310101198362,
+              "low": 0.5680764532618184,
+              "mean": 0.9108753260405319,
+              "supported_psgs": 24
+            }
+          },
+          "strata": {
+            "both": {
+              "counts_entries_matches30_matches15": [
+                182,
+                26,
+                29
+              ],
+              "recall_contribution_pp": {
+                "high": 1.216561830372572,
+                "low": 0.0,
+                "mean": 0.490772102025299,
+                "supported_psgs": 23
+              }
+            },
+            "neither": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            },
+            "only_15s": {
+              "counts_entries_matches30_matches15": [
+                129,
+                0,
+                8
+              ],
+              "recall_contribution_pp": {
+                "high": 6.586960239553749,
+                "low": 0.8786394992779721,
+                "mean": 3.250512361765559,
+                "supported_psgs": 23
+              }
+            },
+            "only_30s": {
+              "counts_entries_matches30_matches15": [
+                0,
+                0,
+                0
+              ],
+              "recall_contribution_pp": {
+                "high": 0.0,
+                "low": 0.0,
+                "mean": 0.0,
+                "supported_psgs": 23
+              }
+            }
+          },
+          "workload_ci_in_descriptive_band": false
+        }
+      },
+      "entries": 311,
+      "n2_parity": true,
+      "observed_exits": 310,
+      "psgs": 24,
+      "psgs_with_entries": 23,
+      "scored_edge_hours": 172.63333333333333
+    }
+  },
+  "frozen_sha256": "314947655a922af8d56b566dc2eb354703c6590d5eac375f5ad1c529c70b06e8",
+  "gates_s_30_15": [
+    0,
+    150
+  ],
+  "input_trace_seals": {
+    "calibration": "4be0d7a193715adb7f659198d87702f4d6bf03c58144081216742f4bd409adfd",
+    "isruc": "9357a8091dfc4a9a44855580da5176d5b7772bb8d77440269dadb408a0ea643e",
+    "mgh": "14188f1bbcc75b05c889534fad9dc802264471ed3c24f9772691660a7af3e7a2"
+  },
+  "protocol_sha256": "88ed337ede385ebc7a0991027fdf316aac9169214601c53b84039b924f3bb099",
+  "target": "N3"
+}

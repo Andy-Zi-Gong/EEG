@@ -1,0 +1,145 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "pointwise": true,
+    "seed": 20261205,
+    "unit": "paired participant"
+  },
+  "cohort": "ISRUC-I",
+  "estimand": "Range of 15-s minus 30-s PSG-macro recall on shared entries using either observed annotation per entry, chosen jointly for both cadences after full fixed-alert matching. Endpoint intervals resample PSGs. The choice acts on scored hits, without synthesizing a new hypnogram.",
+  "gates_s_30_15": [
+    75,
+    165
+  ],
+  "implementation_sha256": "06ea00f90d6ac58144d8ae1d79156aeedd8f41792b2189f68960fa853f5d0e67",
+  "parity_reference_sha256": "27f3da0304fef7ab71b0512ef8d50b2d0fec5f96f7b4557a2d0fc2699dd61c51",
+  "psgs": 97,
+  "schema_version": 1,
+  "scores": {
+    "60000": {
+      "both_exits_observed": {
+        "entries": 1656,
+        "high": {
+          "high": 8.809450826110059,
+          "low": 5.0327390175586055,
+          "mean": 6.890083138681524,
+          "supported_psgs": 97
+        },
+        "low": {
+          "high": 5.880225717982892,
+          "low": 2.133961798598721,
+          "mean": 3.9688726359983297,
+          "supported_psgs": 97
+        },
+        "pooled_pp": [
+          3.260869565217391,
+          6.823671497584541
+        ],
+        "psgs": 97
+      },
+      "exact_complete": {
+        "entries": 756,
+        "high": {
+          "high": 12.254727672902858,
+          "low": 4.413544715518399,
+          "mean": 8.096428425375795,
+          "supported_psgs": 95
+        },
+        "low": {
+          "high": 12.254727672902858,
+          "low": 4.413544715518399,
+          "mean": 8.096428425375795,
+          "supported_psgs": 95
+        },
+        "pooled_pp": [
+          5.9523809523809526,
+          5.9523809523809526
+        ],
+        "psgs": 95
+      },
+      "shared_entry": {
+        "entries": 1679,
+        "high": {
+          "high": 8.81871192570434,
+          "low": 5.104233877670927,
+          "mean": 6.931397468679239,
+          "supported_psgs": 97
+        },
+        "low": {
+          "high": 5.726412162706461,
+          "low": 1.881311462019766,
+          "mean": 3.773202324101971,
+          "supported_psgs": 97
+        },
+        "pooled_pp": [
+          3.275759380583681,
+          6.8493150684931505
+        ],
+        "psgs": 97
+      }
+    },
+    "60024": {
+      "both_exits_observed": {
+        "entries": 1656,
+        "high": {
+          "high": 4.066398003284157,
+          "low": 0.6483886592467343,
+          "mean": 2.327993122772491,
+          "supported_psgs": 97
+        },
+        "low": {
+          "high": 0.3575073757171208,
+          "low": -3.289097620029317,
+          "mean": -1.4575112855790837,
+          "supported_psgs": 97
+        },
+        "pooled_pp": [
+          -1.8115942028985508,
+          2.475845410628019
+        ],
+        "psgs": 97
+      },
+      "exact_complete": {
+        "entries": 756,
+        "high": {
+          "high": 8.61285625543438,
+          "low": 0.6872451388741282,
+          "mean": 4.41297299192036,
+          "supported_psgs": 95
+        },
+        "low": {
+          "high": 8.61285625543438,
+          "low": 0.6872451388741282,
+          "mean": 4.41297299192036,
+          "supported_psgs": 95
+        },
+        "pooled_pp": [
+          3.1746031746031744,
+          3.1746031746031744
+        ],
+        "psgs": 95
+      },
+      "shared_entry": {
+        "entries": 1679,
+        "high": {
+          "high": 4.1188342506082165,
+          "low": 0.7130536543387823,
+          "mean": 2.3989732508359634,
+          "supported_psgs": 97
+        },
+        "low": {
+          "high": 0.2271258901011261,
+          "low": -3.5378913798114575,
+          "mean": -1.6191027821100694,
+          "supported_psgs": 97
+        },
+        "pooled_pp": [
+          -1.786777843954735,
+          2.501488981536629
+        ],
+        "psgs": 97
+      }
+    }
+  },
+  "shared_entries_with_censoring": 23
+}

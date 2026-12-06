@@ -1,0 +1,85 @@
+{
+  "cadence_seconds": {
+    "15": {
+      "confirmed": 1,
+      "eligible": 1,
+      "entries": [
+        {
+          "documented_end_ms": 150000,
+          "documented_remaining_ms": 44990,
+          "eligible": true,
+          "entry_ms": 90000,
+          "exit_observed": true,
+          "matched": true,
+          "matched_cutoff_ms": 105000,
+          "matched_receipt_ms": 105010
+        }
+      ],
+      "rates": {
+        "conditional_recall_pct": 100.0,
+        "confirmed_recall_pct": 100.0,
+        "matched_per_h": 24.0,
+        "notifications_per_h": 24.0,
+        "opportunity_pct": 100.0,
+        "recall_with_30s_reserve_pct": 100.0,
+        "unmatched_per_h": 0.0
+      },
+      "reference_entries": 1,
+      "scored_edge_hours": 0.041666666666666664,
+      "sent": 1,
+      "sent_cutoffs_ms": [
+        105000
+      ],
+      "unmatched": 0,
+      "with_30s_reserve": 1
+    },
+    "30": {
+      "confirmed": 1,
+      "eligible": 1,
+      "entries": [
+        {
+          "documented_end_ms": 150000,
+          "documented_remaining_ms": 29990,
+          "eligible": true,
+          "entry_ms": 90000,
+          "exit_observed": true,
+          "matched": true,
+          "matched_cutoff_ms": 120000,
+          "matched_receipt_ms": 120010
+        }
+      ],
+      "rates": {
+        "conditional_recall_pct": 100.0,
+        "confirmed_recall_pct": 100.0,
+        "matched_per_h": 24.0,
+        "notifications_per_h": 24.0,
+        "opportunity_pct": 100.0,
+        "recall_with_30s_reserve_pct": 0.0,
+        "unmatched_per_h": 0.0
+      },
+      "reference_entries": 1,
+      "scored_edge_hours": 0.041666666666666664,
+      "sent": 1,
+      "sent_cutoffs_ms": [
+        120000
+      ],
+      "unmatched": 0,
+      "with_30s_reserve": 0
+    }
+  },
+  "deadline_ms": 60000,
+  "mode": "offline destination-only entry task",
+  "opportunity_strata": {
+    "both": 1,
+    "neither": 0,
+    "only_15s": 0,
+    "only_30s": 0
+  },
+  "recall_difference_pp": 0.0,
+  "refractory_s_30_15": [
+    0,
+    0
+  ],
+  "target": "N2",
+  "trace_sha256": "ee9c001e1acec63d8bb3438e4f31c565380bb93a8ac4506719189e8efdc01e5f"
+}

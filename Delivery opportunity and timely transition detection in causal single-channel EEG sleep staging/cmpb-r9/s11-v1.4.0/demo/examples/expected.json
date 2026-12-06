@@ -1,0 +1,207 @@
+{
+  "deadlines_ms": {
+    "60000": {
+      "cadence_seconds": {
+        "15": {
+          "confirmed": 2,
+          "eligible": 2,
+          "entries": [
+            {
+              "documented_end_ms": 60000,
+              "documented_remaining_ms": 14990,
+              "eligible": true,
+              "entry_ms": 30000,
+              "exit_observed": true,
+              "matched": true,
+              "matched_cutoff_ms": 45000,
+              "matched_receipt_ms": 45010
+            },
+            {
+              "documented_end_ms": 180000,
+              "documented_remaining_ms": 44990,
+              "eligible": true,
+              "entry_ms": 90000,
+              "exit_observed": true,
+              "matched": true,
+              "matched_cutoff_ms": 135000,
+              "matched_receipt_ms": 135010
+            }
+          ],
+          "rates": {
+            "conditional_recall_pct": 100.0,
+            "confirmed_recall_pct": 100.0,
+            "matched_per_h": 30.0,
+            "notifications_per_h": 45.0,
+            "opportunity_pct": 100.0,
+            "recall_with_30s_reserve_pct": 50.0,
+            "unmatched_per_h": 15.0
+          },
+          "reference_entries": 2,
+          "scored_edge_hours": 0.06666666666666667,
+          "sent": 3,
+          "sent_cutoffs_ms": [
+            45000,
+            135000,
+            225000
+          ],
+          "unmatched": 1,
+          "with_30s_reserve": 1
+        },
+        "30": {
+          "confirmed": 0,
+          "eligible": 1,
+          "entries": [
+            {
+              "documented_end_ms": 60000,
+              "documented_remaining_ms": null,
+              "eligible": false,
+              "entry_ms": 30000,
+              "exit_observed": true,
+              "matched": false,
+              "matched_cutoff_ms": null,
+              "matched_receipt_ms": null
+            },
+            {
+              "documented_end_ms": 180000,
+              "documented_remaining_ms": null,
+              "eligible": true,
+              "entry_ms": 90000,
+              "exit_observed": true,
+              "matched": false,
+              "matched_cutoff_ms": null,
+              "matched_receipt_ms": null
+            }
+          ],
+          "rates": {
+            "conditional_recall_pct": 0.0,
+            "confirmed_recall_pct": 0.0,
+            "matched_per_h": 0.0,
+            "notifications_per_h": 15.0,
+            "opportunity_pct": 50.0,
+            "recall_with_30s_reserve_pct": 0.0,
+            "unmatched_per_h": 15.0
+          },
+          "reference_entries": 2,
+          "scored_edge_hours": 0.06666666666666667,
+          "sent": 1,
+          "sent_cutoffs_ms": [
+            150000
+          ],
+          "unmatched": 1,
+          "with_30s_reserve": 0
+        }
+      },
+      "opportunity_strata": {
+        "both": 1,
+        "neither": 0,
+        "only_15s": 1
+      },
+      "recall_difference_pp": 100.0
+    },
+    "60024": {
+      "cadence_seconds": {
+        "15": {
+          "confirmed": 2,
+          "eligible": 2,
+          "entries": [
+            {
+              "documented_end_ms": 60000,
+              "documented_remaining_ms": 14990,
+              "eligible": true,
+              "entry_ms": 30000,
+              "exit_observed": true,
+              "matched": true,
+              "matched_cutoff_ms": 45000,
+              "matched_receipt_ms": 45010
+            },
+            {
+              "documented_end_ms": 180000,
+              "documented_remaining_ms": 44990,
+              "eligible": true,
+              "entry_ms": 90000,
+              "exit_observed": true,
+              "matched": true,
+              "matched_cutoff_ms": 135000,
+              "matched_receipt_ms": 135010
+            }
+          ],
+          "rates": {
+            "conditional_recall_pct": 100.0,
+            "confirmed_recall_pct": 100.0,
+            "matched_per_h": 30.0,
+            "notifications_per_h": 45.0,
+            "opportunity_pct": 100.0,
+            "recall_with_30s_reserve_pct": 50.0,
+            "unmatched_per_h": 15.0
+          },
+          "reference_entries": 2,
+          "scored_edge_hours": 0.06666666666666667,
+          "sent": 3,
+          "sent_cutoffs_ms": [
+            45000,
+            135000,
+            225000
+          ],
+          "unmatched": 1,
+          "with_30s_reserve": 1
+        },
+        "30": {
+          "confirmed": 1,
+          "eligible": 1,
+          "entries": [
+            {
+              "documented_end_ms": 60000,
+              "documented_remaining_ms": null,
+              "eligible": false,
+              "entry_ms": 30000,
+              "exit_observed": true,
+              "matched": false,
+              "matched_cutoff_ms": null,
+              "matched_receipt_ms": null
+            },
+            {
+              "documented_end_ms": 180000,
+              "documented_remaining_ms": 29976,
+              "eligible": true,
+              "entry_ms": 90000,
+              "exit_observed": true,
+              "matched": true,
+              "matched_cutoff_ms": 150000,
+              "matched_receipt_ms": 150024
+            }
+          ],
+          "rates": {
+            "conditional_recall_pct": 100.0,
+            "confirmed_recall_pct": 50.0,
+            "matched_per_h": 15.0,
+            "notifications_per_h": 15.0,
+            "opportunity_pct": 50.0,
+            "recall_with_30s_reserve_pct": 0.0,
+            "unmatched_per_h": 0.0
+          },
+          "reference_entries": 2,
+          "scored_edge_hours": 0.06666666666666667,
+          "sent": 1,
+          "sent_cutoffs_ms": [
+            150000
+          ],
+          "unmatched": 0,
+          "with_30s_reserve": 0
+        }
+      },
+      "opportunity_strata": {
+        "both": 1,
+        "neither": 0,
+        "only_15s": 1
+      },
+      "recall_difference_pp": 50.0
+    }
+  },
+  "format_version": 1,
+  "mode": "N2 destination-only replay; not an online stager",
+  "refractory_seconds": {
+    "15": 0,
+    "30": 0
+  },
+  "trace_sha256": "09cb7c81b6cbb3d08994f1c84994d04bc3449a39109c5576e625134c41968e82"
+}

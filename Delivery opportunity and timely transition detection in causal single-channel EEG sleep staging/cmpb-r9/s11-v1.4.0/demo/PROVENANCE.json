@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "release_commit": "e206e86a149a6684dcc20da9a5d5abf9d85cdc62",
+  "sha256_of_archive_s6": "1830d6cd22db35f85889f9c2922827dae69dd07fa49a0b90d71b424ca03d7fc1",
+  "tested_environment": {
+    "python": "3.9.12",
+    "numpy": "1.23.5",
+    "scipy": "1.10.1"
+  },
+  "files": {
+    "LICENSE.earlier_release": {
+      "sha256": "f44f82567f2a5a9fc6de9e83057320189e08eeb3ab740b0f36c4ea55fc3f76bc",
+      "origin": "GitHub commit e206e86a149a6684dcc20da9a5d5abf9d85cdc62, replay/LICENSE.earlier_release",
+      "git_blob": "1712cbf5aa3cdff319b8a2a1992cacbceee05012"
+    },
+    "N2_budget_protocol.md": {
+      "sha256": "43ec339396f533287829bb3a4c0af1af11be821f4265eb89795b4fe6f99ce39a",
+      "origin": "Unchanged from Supplementary File S6: N2_budget_protocol.md"
+    },
+    "README.md": {
+      "sha256": "e6551c01f5b90a142adf8d53d536bff8d96ad961f8aa81c5c13604a6cc31e9da",
+      "origin": "CMPB companion demo"
+    },
+    "examples/expected.json": {
+      "sha256": "8fa4f6bd9af77fdf2a2c4c9e0e6e1d1a2d4cd5c0ac48bf2a15f21daf46bee19b",
+      "origin": "CMPB companion demo"
+    },
+    "examples/two_entries.csv": {
+      "sha256": "09cb7c81b6cbb3d08994f1c84994d04bc3449a39109c5576e625134c41968e82",
+      "origin": "CMPB companion demo"
+    },
+    "replay_demo.py": {
+      "sha256": "3cb0dd67c34f37be5d94332b0d184310a3b32c746a7383c8c887b2b1a21a32ce",
+      "origin": "CMPB companion demo"
+    },
+    "requirements.txt": {
+      "sha256": "b83fd8eb778d2ec41d470d008a3d0663dac70d1edd79ece1dba42fe5d05c48e0",
+      "origin": "CMPB companion demo"
+    },
+    "score_n2_budget.py": {
+      "sha256": "fb322b432635510f3ab873e2ed1b890958f4c1cc50698d951b74bd7c8b4d1496",
+      "origin": "Unchanged from Supplementary File S6: score_n2_budget.py"
+    },
+    "scripts/score_ordered_transitions.py": {
+      "sha256": "a9c7a4e63de27a0e1358a79f1931644f2a5036a350b5108da2c9abd1fe1d212a",
+      "origin": "GitHub commit e206e86a149a6684dcc20da9a5d5abf9d85cdc62, replay/scripts/score_ordered_transitions.py",
+      "git_blob": "5b945fd0aad45a3adb41c43267a033ed5aeb0bb7"
+    },
+    "scripts/sit_bspc_stage_at_delivery.py": {
+      "sha256": "6556d1d82daeeec35598175c6b4b08eb1c67e160d8d75b958ada28e73fe1a944",
+      "origin": "GitHub commit e206e86a149a6684dcc20da9a5d5abf9d85cdc62, replay/scripts/sit_bspc_stage_at_delivery.py",
+      "git_blob": "8f9e90d29b75880106dde39c6bea8a59a0a6e144"
+    },
+    "tests/test_replay_demo.py": {
+      "sha256": "c5e62f06a95871d1ce1b99d57ce2480cbf2b90e934221f0fc3fe660a22e99b22",
+      "origin": "CMPB companion demo"
+    },
+    "tests/test_score_ordered_transitions.py": {
+      "sha256": "5f973e803fd0b669e4b01e93984cc70f1db9b8ac6b83933df1e12726f1abc331",
+      "origin": "GitHub commit e206e86a149a6684dcc20da9a5d5abf9d85cdc62, replay/tests/test_score_ordered_transitions.py",
+      "git_blob": "d30457156f655086cdadac2266f85f6917fc3f56"
+    },
+    "tests/test_sit_bspc_stage_at_delivery.py": {
+      "sha256": "ed40b06c37add07c0ab2258b2d53c731287c7e8968cd584c8b10200d81aea6ff",
+      "origin": "GitHub commit e206e86a149a6684dcc20da9a5d5abf9d85cdc62, replay/tests/test_sit_bspc_stage_at_delivery.py",
+      "git_blob": "41521918947a6d5e03f41454483e9b4471bf77de"
+    }
+  }
+}
