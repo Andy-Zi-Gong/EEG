@@ -1,4 +1,4 @@
-# Patch-level band-power supervision reduces the balanced accuracy gain from cross-epoch change prediction in single-epoch EEG sleep staging
+# Band-power and cross-epoch change prediction for single-epoch EEG sleep staging: A factorial study
 
 Figure and numerical replication materials. The directory URL is unchanged to preserve existing links.
 
@@ -11,7 +11,7 @@ The current CNN comparison holds triplet and endpoint waveform exposure fixed ac
 | Wearanize+ OA, scorer 1 | 96 participants | +8.24 | +1.30 | −6.93 [−7.88, −5.98] |
 | HMC | 151 recordings | +6.75 | +1.62 | −5.12 [−5.92, −4.33] |
 
-The joint recipe had the highest BA within the factorial; the matched comparisons do not establish superiority over Rich46 ridge. Both cohorts were examined before the focal contrast was selected. The REM–N2 analyses are exploratory and concern predicted ordering, not identity of learned features. See the [seven-figure gallery](eswa-figures/) for vector PDFs and CPU plotting instructions.
+The joint recipe had the highest BA within the factorial; the matched comparisons do not establish superiority over Rich46 ridge. Both cohorts were examined before the focal contrast was selected. The REM–N2 analyses are exploratory and concern predicted ordering, not identity of learned features. See the [ten-figure gallery](eswa-figures/) for the architecture, stage confusion and interaction heatmaps, six-axis profiles, paired estimates, and offline plotting instructions.
 
 ## Historical unequal-exposure replication companion
 

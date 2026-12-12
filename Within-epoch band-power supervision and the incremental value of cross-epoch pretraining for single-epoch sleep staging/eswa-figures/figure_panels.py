@@ -1,7 +1,8 @@
 """Publication figures for the fixed, four-arm sleep-staging study.
 
-Inputs are aggregate estimates already in the numerical companion. No epoch
-records, sample waveforms, trained models, or simulated results are used.
+Inputs are aggregate estimates checked against the numerical companion, including
+stage-present-unit confusion rates. No epoch records, sample waveforms, trained
+models, or simulated results are used.
 """
 from argparse import ArgumentParser
 import json
@@ -11,7 +12,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
+from matplotlib.patches import Rectangle
 from matplotlib.ticker import MultipleLocator
 import numpy as np
 
@@ -21,13 +22,13 @@ EXTERNAL = (*FOCAL, OA2)
 INK, MUTED = '#182b40', '#405268'
 BLUE, ORANGE, TEAL, PURPLE = '#2b6095', '#a6501b', '#177967', '#655290'
 GRID, LIGHT, EDGE = '#e4eaf0', '#f5f8fb', '#c3ceda'
-BAND, CHANGE, LATENT = '#e6f3ef', '#fcf0e5', '#e8f0fa'
 COHORT = {OA1: ('OA1', BLUE, 'o'), HMC: ('HMC', ORANGE, 'D'), OA2: ('OA2', TEAL, 's')}
 ARMS = ('A', 'A_B', 'A_P', 'A_P_B')
 A_LABELS = [r'$A$', r'$A+B$', r'$A+P$', r'$A+P+B$']
 NAMES = ('fig01_matched_design', 'current_factorial', 'fig03_stage_attribution',
          'fig04_pair_correction', 'fig05_pair_decomposition', 'figs01_decision_and_blocks',
-         'figs02_archived_comparators')
+         'figs02_archived_comparators', 'fig_stage_confusion_interaction',
+         'figs03_all_arm_confusions', 'figs04_six_axis_profiles')
 STYLE = {
     'font.family': 'DejaVu Sans', 'font.size': 8.7, 'axes.labelsize': 8.9,
     'axes.titlesize': 9.5, 'axes.labelcolor': INK, 'text.color': INK,
@@ -85,82 +86,6 @@ def export(fig, name, directory, gallery):
         fig.savefig(gallery / f'{name}.svg', metadata={'Creator': 'ESWA figure generator', 'Date': None})
         fig.savefig(gallery / f'{name}.png', dpi=220, metadata={'Software': 'ESWA figure generator'})
     plt.close(fig)
-
-
-def design():
-    fig, ax = plt.subplots(figsize=(6.8, 4.28))
-    fig.subplots_adjust(left=.01, right=.99, bottom=.02, top=.99)
-    ax.set(xlim=(0, 100), ylim=(0, 100))
-    ax.axis('off')
-
-    def text(x, y, s, **kwargs):
-        ax.text(x, y, s, va='center', **kwargs)
-
-    def box(x, y, w, h, fc=LIGHT, ec=EDGE):
-        patch = FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.24,rounding_size=1.2',
-                               edgecolor=ec, facecolor=fc, linewidth=.78, zorder=1)
-        ax.add_patch(patch)
-
-    def card(x, y, w, h, head, body, fc=LIGHT, ec=EDGE):
-        box(x, y, w, h, fc, ec)
-        text(x+1.6, y+h-3.5, head, weight='bold', fontsize=8.9)
-        text(x+1.6, y+h*.35-1.1, body, fontsize=8.0, color=MUTED, linespacing=1.17)
-
-    def arrow(x, y, xx, yy, **kwargs):
-        ax.add_patch(FancyArrowPatch((x, y), (xx, yy), color=kwargs.pop('color', MUTED),
-                                    arrowstyle='-|>', mutation_scale=8.2, linewidth=.8,
-                                    connectionstyle='arc3', **kwargs))
-
-    text(1, 96, 'a  Training paths and their targets', fontsize=10.1, weight='bold')
-    text(1, 90.5, 'Identical masked waveform inputs for all arms', fontsize=8.0, color=MUTED)
-    text(1, 85, 'Triplet  |  three consecutive epochs', fontsize=7.9, color=MUTED)
-    for i, p in enumerate((-1, 0, 1)):
-        x = 1+9.25*i
-        box(x, 75.2, 7.7, 6.6)
-        text(x+3.85, 78.5, [r'$t-1$', r'$t$', r'$t+1$'][i], ha='center', fontsize=9)
-    text(1, 68.4, 'Five-epoch target window', fontsize=7.9, color=MUTED)
-    for i, s in enumerate((r'$c-2$', '', '', '', r'$c+2$')):
-        x = 1 + 5.65*i
-        if s:
-            box(x, 58.8, 4.95, 6.6, CHANGE)
-            text(x+2.475, 62.1, s, ha='center', fontsize=8)
-        else:
-            ax.add_patch(Rectangle((x, 58.8), 4.95, 6.6, facecolor='white', edgecolor=EDGE,
-                                   linewidth=.72, linestyle=(0, (2, 1))))
-            text(x+2.475, 62.1, '·', ha='center', color=MUTED)
-    text(1, 54.4, 'Only the two endpoints enter this path', fontsize=7.5, color=MUTED)
-    card(33.4, 61, 23.4, 24, 'Shared EEG encoder', 'Masked patch tokens\nOne pass per epoch\nMatched exposure', LATENT, '#7798bb')
-    arrow(28.4, 78.5, 33.2, 78.5)
-    arrow(28.8, 62.1, 33.2, 66.7)
-    card(62.8, 79.5, 36.0, 13.3, '$A$   Masked latent prediction', 'Teacher targets on both paths', LIGHT)
-    card(62.8, 63.8, 36.0, 13.3, '$P$   Patch band-power prediction', 'Five log powers on the triplet path', BAND, '#75ac9f')
-    card(62.8, 48.1, 36.0, 13.3, '$B$   Signed slow-activity changes', 'Ordered endpoint features; 30/60/90 s', CHANGE, '#c59a75')
-    arrow(57.0, 78.5, 62.6, 83.5)
-    arrow(57.0, 72.6, 62.6, 71.0, color=TEAL)
-    arrow(57.0, 64.2, 62.6, 55.0, color=ORANGE)
-    ax.plot([1, 99], [44, 44], color=EDGE, linewidth=.75)
-    text(1, 39, 'b  Four matched recipes', fontsize=10.1, weight='bold')
-    text(15, 31.7, 'No power target', ha='center', fontsize=7.9, color=MUTED)
-    text(39, 31.7, 'With power target', ha='center', fontsize=7.9, color=MUTED)
-    for i, (x, y, s, fc) in enumerate(((3.8, 20.7, '$A$', LIGHT), (27.8, 20.7, '$A+P$', BAND),
-                                      (3.8, 8.5, '$A+B$', CHANGE), (27.8, 8.5, '$A+P+B$', '#f0eee1'))):
-        box(x, y, 21.8, 8.5, fc)
-        text(x+10.9, y+4.25, s, ha='center', fontsize=10)
-    arrow(14.75, 20.4, 14.75, 17.3, color=ORANGE)
-    arrow(38.75, 20.4, 38.75, 17.3, color=ORANGE)
-    text(51.1, 18.8, 'Add $B$', color=ORANGE, fontsize=8.1)
-    text(3.8, 4.5, '$A$ is present in all four recipes', fontsize=7.7, color=MUTED)
-    ax.plot([61.3, 61.3], [3, 41], color=EDGE, linewidth=.75)
-    text(64, 39, 'c  Single-epoch scoring', fontsize=10.1, weight='bold')
-    for y, s, fc in ((28, 'Current 30 s EEG, one derivation', LIGHT),
-                     (17.5, 'Frozen encoder, mean pooling', LATENT),
-                     (7, 'Source-fitted ridge, five stages', LIGHT)):
-        box(64.1, y, 34.5, 7.1, fc)
-        text(81.35, y+3.55, s, ha='center', fontsize=8.25)
-    arrow(81.35, 27.8, 81.35, 24.85)
-    arrow(81.35, 17.3, 81.35, 14.35)
-    text(64.1, 3.0, 'No neighbouring epoch at scoring', fontsize=7.7, color=MUTED)
-    return fig
 
 
 def factorial(orig):
@@ -337,10 +262,14 @@ def comparators(bench):
     return fig
 
 
-def plot_suite(output, orig, r5, rem, block, rank, bench, gallery=None):
+def plot_suite(output, orig, r5, rem, block, rank, bench, profiles, gallery=None):
+    from study_visuals import architecture, confusion_interaction, all_arm_confusions, stage_radar
+
     with plt.rc_context(STYLE):
-        functions = ((design, ()), (factorial, (orig,)), (attribution, (orig, r5)), (pairs, (rank,)),
-                     (decomposition, (rank,)), (diagnostics, (rem,block)), (comparators, (bench,)))
+        functions = ((architecture, ()), (factorial, (orig,)), (attribution, (orig, r5)), (pairs, (rank,)),
+                     (decomposition, (rank,)), (diagnostics, (rem,block)), (comparators, (bench,)),
+                     (confusion_interaction, (profiles,)), (all_arm_confusions, (profiles,)), (stage_radar, (profiles,)))
+        assert len(NAMES) == len(functions)
         for name, (plot, args) in zip(NAMES, functions):
             export(plot(*args), name, Path(output), Path(gallery) if gallery else None)
 
@@ -397,4 +326,4 @@ if __name__ == '__main__':
     options = parser.parse_args()
     options.output.mkdir(parents=True, exist_ok=True)
     plot_suite(options.output, **json.loads(options.data.read_text(encoding='utf-8')), gallery=options.output)
-    print('Seven figures regenerated from aggregate estimates.')
+    print(f'{len(NAMES)} figures regenerated from the protocol and aggregate estimates.')
