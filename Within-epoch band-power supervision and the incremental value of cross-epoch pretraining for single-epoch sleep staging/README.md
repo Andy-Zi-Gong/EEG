@@ -1,6 +1,21 @@
-# Within-epoch band-power supervision and the incremental value of cross-epoch pretraining for single-epoch sleep staging
+# Patch-level band-power supervision reduces the balanced accuracy gain from cross-epoch change prediction in single-epoch EEG sleep staging
 
-Numerical replication materials for the study by Zihao Gong, Jiran Li, Jiayi Fang, Weidong Li, Xiaoyi Ge and Yongqiang Xie.
+Figure and numerical replication materials. The directory URL is unchanged to preserve existing links.
+
+## Matched four-arm CNN: current figures
+
+The current CNN comparison holds triplet and endpoint waveform exposure fixed across all four training arms. Only the auxiliary targets vary. At scoring the frozen CNN and source-fitted ridge use one complete 30 s EEG epoch from one derivation, with no target fitting. Adding the signed change objective improved five-stage balanced accuracy under either background, but the improvement was smaller when patch-level band power was predicted during pretraining.
+
+| Evaluation grid | Units | Change gain without power (pp) | Change gain with power (pp) | Interaction (pp; paired 95% interval) |
+|---|---:|---:|---:|---:|
+| Wearanize+ OA, scorer 1 | 96 participants | +8.24 | +1.30 | −6.93 [−7.88, −5.98] |
+| HMC | 151 recordings | +6.75 | +1.62 | −5.12 [−5.92, −4.33] |
+
+The joint recipe had the highest BA within the factorial; the matched comparisons do not establish superiority over Rich46 ridge. Both cohorts were examined before the focal contrast was selected. The REM–N2 analyses are exploratory and concern predicted ordering, not identity of learned features. See the [seven-figure gallery](eswa-figures/) for vector PDFs and CPU plotting instructions.
+
+## Historical unequal-exposure replication companion
+
+The previous release by Zihao Gong, Jiran Li, Jiayi Fang, Weidong Li, Xiaoyi Ge and Yongqiang Xie remains available below. Its reductions, replay code and data files have not changed. Its results are distinct from the matched CNN figures above.
 
 All four factorial recipes use masked latent prediction (`A`). The two added objectives are within-epoch log band-power prediction (`P`) and measured cross-epoch slow-activity differences (`B`). Every recipe classifies one 30 s EEG waveform per decision. The retrospective interaction is
 
